@@ -1889,6 +1889,1245 @@
       ],
       "status" : "current",
       "statusNote" : "Issued by Goldman Sachs. In January 2026 Apple named JPMorgan Chase as the next issuer; the move is expected to take about two years, and cards, rates and Mastercard stay the same."
+    },
+    {
+      "annualFee" : 95,
+      "art" : {
+        "endHex" : "#0B3A7A",
+        "label" : "Amex",
+        "startHex" : "#2A7DE1"
+      },
+      "baseRate" : 1,
+      "id" : "amex-blue-cash-preferred",
+      "issuer" : {
+        "id" : "amex",
+        "name" : "American Express"
+      },
+      "name" : "Blue Cash Preferred",
+      "network" : "amex",
+      "notes" : [
+        "$0 annual fee the first year, then $95.",
+        "American Express is not accepted in Costco warehouses. 2.7% foreign transaction fee.",
+        "The Disney streaming credit (up to $10 a month) is a statement credit, not cash back, and is not counted."
+      ],
+      "provenance" : {
+        "isUserEntered" : false,
+        "lastVerified" : "2026-12-15",
+        "sources" : [
+          {
+            "title" : "American Express: Blue Cash Preferred",
+            "url" : "https://www.americanexpress.com/us/credit-cards/card/blue-cash-preferred/"
+          },
+          {
+            "title" : "American Express: Blue Cash Preferred offer terms",
+            "url" : "https://www.americanexpress.com/en-us/credit-cards/apply/terms/personal/blue-cash-preferred-credit-card/25330-10-0#offer-terms"
+          },
+          {
+            "title" : "American Express: supermarket, gas and streaming definitions",
+            "url" : "https://www.americanexpress.com/us/content/rewards-info/retail.html"
+          },
+          {
+            "title" : "American Express: transit definition",
+            "url" : "https://www.americanexpress.com/us/content/rewards-info/travel.html"
+          }
+        ]
+      },
+      "redemptionNote" : "Reward Dollars: a statement credit, Amazon.com checkout or a deposit to an American Express savings account, with no minimum.",
+      "rules" : [
+        {
+          "cap" : {
+            "amount" : 6000,
+            "basis" : "spend",
+            "groupID" : "supermarkets",
+            "period" : "calendar-year"
+          },
+          "id" : "bcp-supermarkets",
+          "match" : {
+            "categories" : [
+              "groceries"
+            ],
+            "excludedMerchantTags" : [
+              "superstore",
+              "warehouse-club",
+              "convenience-store"
+            ],
+            "exclusionNote" : "American Express does not count superstores, convenience stores, warehouse clubs or meal-kit services as U.S. supermarkets."
+          },
+          "note" : "6% on the first $6,000 a calendar year, then 1%. U.S. supermarkets only. Specialty food stores (bakeries, butchers, wine shops) and online superstores such as Amazon are not included.",
+          "rate" : 6,
+          "title" : "U.S. supermarkets"
+        },
+        {
+          "id" : "bcp-streaming",
+          "match" : {
+            "categories" : [
+              "streaming"
+            ],
+            "merchants" : [
+              "amazon-prime-video",
+              "apple-music",
+              "apple-tv",
+              "audible",
+              "disney-plus",
+              "espn-plus",
+              "fubo",
+              "max",
+              "hulu",
+              "netflix",
+              "pandora",
+              "paramount-plus",
+              "peacock",
+              "siriusxm",
+              "sling-tv",
+              "spotify",
+              "starz",
+              "youtube-premium",
+              "youtube-tv"
+            ]
+          },
+          "note" : "Only the services American Express names. Subscriptions bundled with or billed by another company (a phone or cable provider, an app store) may not count.",
+          "rate" : 6,
+          "title" : "Select U.S. streaming"
+        },
+        {
+          "id" : "bcp-transit",
+          "match" : {
+            "categories" : [
+              "transit",
+              "rideshare",
+              "parking-tolls"
+            ]
+          },
+          "note" : "Trains, buses, subways, ferries, taxis, rideshare, tolls and parking. Airfare, car rental and cruises are not transit.",
+          "rate" : 3,
+          "title" : "Transit"
+        },
+        {
+          "id" : "bcp-gas",
+          "match" : {
+            "categories" : [
+              "gas"
+            ],
+            "excludedMerchantTags" : [
+              "warehouse-club-fuel",
+              "supermarket-fuel",
+              "superstore-fuel"
+            ],
+            "exclusionNote" : "American Express: superstores, supermarkets and warehouse clubs that sell gasoline are not gas stations."
+          },
+          "note" : "Gasoline at U.S. gas stations. A station that is also a convenience store can still qualify; EV charging, marinas and commercial fuel do not.",
+          "rate" : 3,
+          "title" : "U.S. gas stations"
+        }
+      ],
+      "status" : "current"
+    },
+    {
+      "annualFee" : 0,
+      "art" : {
+        "endHex" : "#2A6FB0",
+        "label" : "Amex",
+        "startHex" : "#7CC4F2"
+      },
+      "baseRate" : 1,
+      "id" : "amex-blue-cash-everyday",
+      "issuer" : {
+        "id" : "amex",
+        "name" : "American Express"
+      },
+      "name" : "Blue Cash Everyday",
+      "network" : "amex",
+      "notes" : [
+        "Each 3% category has its own $6,000 yearly allowance. American Express says “calendar year” for supermarkets and “per year” for the other two; all three reset on January 1 here.",
+        "American Express is not accepted in Costco warehouses. 2.7% foreign transaction fee.",
+        "The Disney streaming credit (up to $7 a month) is a statement credit, not cash back, and is not counted."
+      ],
+      "provenance" : {
+        "isUserEntered" : false,
+        "lastVerified" : "2026-12-15",
+        "sources" : [
+          {
+            "title" : "American Express: Blue Cash Everyday",
+            "url" : "https://www.americanexpress.com/us/credit-cards/card/blue-cash-everyday/"
+          },
+          {
+            "title" : "American Express: Blue Cash Everyday offer terms",
+            "url" : "https://www.americanexpress.com/en-us/credit-cards/apply/terms/personal/blue-cash-everyday-credit-card/25330-10-0#offer-terms"
+          },
+          {
+            "title" : "American Express: supermarket, gas and online retail definitions",
+            "url" : "https://www.americanexpress.com/us/content/rewards-info/retail.html"
+          }
+        ]
+      },
+      "redemptionNote" : "Reward Dollars: a statement credit, Amazon.com checkout or a deposit to an American Express savings account, with no minimum.",
+      "rules" : [
+        {
+          "cap" : {
+            "amount" : 6000,
+            "basis" : "spend",
+            "groupID" : "supermarkets",
+            "period" : "calendar-year"
+          },
+          "id" : "bce-supermarkets",
+          "match" : {
+            "categories" : [
+              "groceries"
+            ],
+            "excludedMerchantTags" : [
+              "superstore",
+              "warehouse-club",
+              "convenience-store"
+            ],
+            "exclusionNote" : "American Express does not count superstores, convenience stores, warehouse clubs or meal-kit services as U.S. supermarkets."
+          },
+          "note" : "3% on the first $6,000 a calendar year, then 1%. U.S. supermarkets only. Specialty food stores (bakeries, butchers, wine shops) and online superstores such as Amazon are not included.",
+          "rate" : 3,
+          "title" : "U.S. supermarkets"
+        },
+        {
+          "cap" : {
+            "amount" : 6000,
+            "basis" : "spend",
+            "groupID" : "online-retail",
+            "period" : "calendar-year"
+          },
+          "id" : "bce-online-retail",
+          "match" : {
+            "categories" : [
+              "online-shopping",
+              "superstores",
+              "department-stores",
+              "wholesale-clubs",
+              "electronics",
+              "apparel",
+              "sporting-goods",
+              "furniture",
+              "pet-stores",
+              "home-improvement"
+            ],
+            "channels" : [
+              "online"
+            ]
+          },
+          "note" : "Goods bought and paid for on a U.S. retailer's website or app, on the first $6,000 a year, then 1%. Restaurants, supermarkets, travel, tickets, streaming, food delivery and phone bills are not online retail, nor are orders paid in the store.",
+          "rate" : 3,
+          "title" : "U.S. online retail"
+        },
+        {
+          "cap" : {
+            "amount" : 6000,
+            "basis" : "spend",
+            "groupID" : "gas",
+            "period" : "calendar-year"
+          },
+          "id" : "bce-gas",
+          "match" : {
+            "categories" : [
+              "gas"
+            ],
+            "excludedMerchantTags" : [
+              "warehouse-club-fuel",
+              "supermarket-fuel",
+              "superstore-fuel"
+            ],
+            "exclusionNote" : "American Express: superstores, supermarkets and warehouse clubs that sell gasoline are not gas stations."
+          },
+          "note" : "3% on the first $6,000 a year, then 1%. Gasoline at U.S. gas stations. A station that is also a convenience store can still qualify; EV charging, marinas and commercial fuel do not.",
+          "rate" : 3,
+          "title" : "U.S. gas stations"
+        }
+      ],
+      "status" : "current"
+    },
+    {
+      "annualFee" : 0,
+      "art" : {
+        "endHex" : "#0A4652",
+        "startHex" : "#1E8C9C"
+      },
+      "baseRate" : 2,
+      "id" : "citi-double-cash",
+      "issuer" : {
+        "id" : "citi",
+        "name" : "Citi"
+      },
+      "name" : "Citi Double Cash",
+      "network" : "mastercard",
+      "notes" : [
+        "2% on every purchase: 1% when you buy and 1% as you pay it off. The second 1% needs at least the minimum payment each month.",
+        "Hotels, car rentals and attractions booked through Citi Travel earn 5% in total. The app cannot tell those bookings apart, so this is not counted.",
+        "Mastercard: not accepted in Costco warehouses. 3% foreign transaction fee."
+      ],
+      "provenance" : {
+        "isUserEntered" : false,
+        "lastVerified" : "2026-12-15",
+        "sources" : [
+          {
+            "title" : "Citi Double Cash product page",
+            "url" : "https://www.citi.com/credit-cards/citi-double-cash-credit-card"
+          },
+          {
+            "title" : "Citi Double Cash additional information",
+            "url" : "https://www.citi.com/credit-cards/citi-double-cash-credit-card/additional-information"
+          }
+        ]
+      },
+      "redemptionNote" : "ThankYou points worth 1 cent each as a statement credit or deposit, with no minimum ($5 minimum for a check).",
+      "rules" : [
+
+      ],
+      "status" : "current"
+    },
+    {
+      "annualFee" : 0,
+      "art" : {
+        "endHex" : "#3E5266",
+        "startHex" : "#8FA3B8"
+      },
+      "baseRate" : 1,
+      "choices" : [
+        {
+          "cap" : {
+            "amount" : 500,
+            "basis" : "spend",
+            "groupID" : "top-category",
+            "period" : "billing-cycle",
+            "periodNote" : "Resets with each statement. Set the card's statement closing day so the app can track it."
+          },
+          "id" : "top-category",
+          "isAutomatic" : true,
+          "note" : "Citi pays 5% on the first $500 in whichever of these categories you spend most on each billing cycle, then 1%. Nothing to choose with Citi; tell the app which category that usually is.",
+          "options" : [
+            {
+              "id" : "restaurants",
+              "match" : {
+                "categories" : [
+                  "restaurants"
+                ],
+                "excludedCategories" : [
+                  "food-delivery"
+                ],
+                "exclusionNote" : "Citi's restaurant category excludes third-party delivery services."
+              },
+              "note" : "Cafes, bars and fast food. Bakeries, caterers and restaurants inside other businesses are not included.",
+              "title" : "Restaurants"
+            },
+            {
+              "id" : "gas",
+              "match" : {
+                "categories" : [
+                  "gas"
+                ],
+                "excludedMerchantTags" : [
+                  "warehouse-club-fuel",
+                  "superstore-fuel"
+                ],
+                "exclusionNote" : "Citi's gas category excludes gas at warehouse clubs and discount stores."
+              },
+              "title" : "Gas stations"
+            },
+            {
+              "id" : "grocery",
+              "match" : {
+                "categories" : [
+                  "groceries"
+                ],
+                "excludedMerchantTags" : [
+                  "superstore",
+                  "warehouse-club"
+                ],
+                "exclusionNote" : "Citi's grocery category excludes superstores and warehouse clubs."
+              },
+              "title" : "Grocery stores"
+            },
+            {
+              "id" : "travel",
+              "match" : {
+                "categories" : [
+                  "airfare",
+                  "hotels",
+                  "cruises",
+                  "travel-agencies"
+                ]
+              },
+              "note" : "Airlines, hotels, cruise lines and travel agencies.",
+              "title" : "Select travel"
+            },
+            {
+              "id" : "transit",
+              "match" : {
+                "categories" : [
+                  "transit",
+                  "rideshare",
+                  "parking-tolls",
+                  "car-rental"
+                ]
+              },
+              "note" : "Transit, taxis, rideshare, tolls, parking and car rental.",
+              "title" : "Select transit"
+            },
+            {
+              "id" : "streaming",
+              "match" : {
+                "categories" : [
+                  "streaming"
+                ]
+              },
+              "note" : "Only the services Citi names.",
+              "title" : "Select streaming services"
+            },
+            {
+              "id" : "drugstores",
+              "match" : {
+                "categories" : [
+                  "drugstores"
+                ]
+              },
+              "title" : "Drugstores"
+            },
+            {
+              "id" : "home-improvement",
+              "match" : {
+                "categories" : [
+                  "home-improvement"
+                ]
+              },
+              "title" : "Home improvement stores"
+            },
+            {
+              "id" : "fitness",
+              "match" : {
+                "categories" : [
+                  "fitness"
+                ]
+              },
+              "title" : "Fitness clubs"
+            },
+            {
+              "id" : "live-entertainment",
+              "match" : {
+                "categories" : [
+                  "entertainment"
+                ],
+                "excludedCategories" : [
+                  "movie-theaters"
+                ],
+                "exclusionNote" : "Citi's live entertainment category excludes movie theaters."
+              },
+              "title" : "Live entertainment"
+            }
+          ],
+          "rate" : 5,
+          "renewal" : "until-changed",
+          "title" : "top eligible category"
+        }
+      ],
+      "id" : "citi-custom-cash",
+      "issuer" : {
+        "id" : "citi",
+        "name" : "Citi"
+      },
+      "name" : "Citi Custom Cash",
+      "network" : "mastercard",
+      "notes" : [
+        "Category details come from Citi's published terms as quoted by reviewers; Citi's own terms page no longer loads for this closed card.",
+        "Mastercard: not accepted in Costco warehouses. 3% foreign transaction fee."
+      ],
+      "provenance" : {
+        "isUserEntered" : false,
+        "lastVerified" : "2026-12-15",
+        "sources" : [
+          {
+            "title" : "Citi Custom Cash page (closed to applicants)",
+            "url" : "https://www.citi.com/credit-cards/citi-custom-cash-credit-card"
+          },
+          {
+            "title" : "Citi Custom Cash page, May 21, 2026 archive",
+            "url" : "https://web.archive.org/web/20260521101502/https://www.citi.com/credit-cards/citi-custom-cash-credit-card"
+          },
+          {
+            "title" : "NerdWallet: Citi Custom Cash closed to new applications",
+            "url" : "https://www.nerdwallet.com/credit-cards/news/citi-custom-cash-closed-to-new-applications"
+          },
+          {
+            "title" : "AskSebby: Citi Custom Cash category definitions",
+            "url" : "https://www.asksebby.com/articles/citi-custom-custom-cash"
+          }
+        ]
+      },
+      "redemptionNote" : "ThankYou points worth 1 cent each as a statement credit or deposit, with no minimum ($5 minimum for a check).",
+      "rules" : [
+
+      ],
+      "status" : "legacy",
+      "statusNote" : "Closed to new applicants on May 28, 2026. Existing cards keep their benefits."
+    },
+    {
+      "annualFee" : 0,
+      "art" : {
+        "endHex" : "#3D1A14",
+        "startHex" : "#9A4A3A"
+      },
+      "baseRate" : 1,
+      "id" : "capital-one-savor",
+      "issuer" : {
+        "id" : "capital-one",
+        "name" : "Capital One"
+      },
+      "name" : "Capital One Savor",
+      "network" : "mastercard",
+      "notes" : [
+        "Capital One Entertainment tickets earn 8%, and hotels, vacation rentals and rental cars booked through Capital One Travel earn 5%. The app cannot tell those bookings apart, so they are not counted.",
+        "Mastercard: not accepted in Costco warehouses. No annual fee and no foreign transaction fee."
+      ],
+      "provenance" : {
+        "isUserEntered" : false,
+        "lastVerified" : "2026-12-15",
+        "sources" : [
+          {
+            "title" : "Capital One Savor product page and FAQ",
+            "url" : "https://www.capitalone.com/credit-cards/savor/"
+          }
+        ]
+      },
+      "redemptionNote" : "Cash back in any amount; it does not expire while the account is open.",
+      "rules" : [
+        {
+          "id" : "savor-grocery",
+          "match" : {
+            "categories" : [
+              "groceries"
+            ],
+            "excludedMerchantTags" : [
+              "superstore",
+              "warehouse-club"
+            ],
+            "exclusionNote" : "Capital One excludes superstores like Walmart and Target; warehouse clubs usually post as clubs, not groceries."
+          },
+          "note" : "Supermarkets and specialty food markets.",
+          "rate" : 3,
+          "title" : "Grocery stores"
+        },
+        {
+          "id" : "savor-dining",
+          "match" : {
+            "categories" : [
+              "restaurants"
+            ]
+          },
+          "note" : "Restaurants, cafes, bars, fast food and bakeries. Food counters inside hotels or grocery stores may not count.",
+          "rate" : 3,
+          "title" : "Dining"
+        },
+        {
+          "id" : "savor-entertainment",
+          "match" : {
+            "categories" : [
+              "entertainment"
+            ]
+          },
+          "note" : "Movie theaters, pro sports, theater, amusement parks, attractions, zoos and bowling. Golf courses and college sports are not included.",
+          "rate" : 3,
+          "title" : "Entertainment"
+        },
+        {
+          "id" : "savor-streaming",
+          "match" : {
+            "categories" : [
+              "streaming"
+            ],
+            "excludedMerchants" : [
+              "amazon-prime-video",
+              "audible"
+            ],
+            "exclusionNote" : "Capital One excludes Prime Video and audiobook subscriptions."
+          },
+          "note" : "Music and video streaming such as Netflix, Hulu and Disney+.",
+          "rate" : 3,
+          "title" : "Popular streaming services"
+        }
+      ],
+      "status" : "current",
+      "statusNote" : "The no-fee Savor (called SavorOne until 2024). The older $95 Savor, kept by some existing cardholders, earns more on dining and entertainment; add it as a custom card."
+    },
+    {
+      "annualFee" : 0,
+      "art" : {
+        "endHex" : "#555B64",
+        "startHex" : "#B4BAC2"
+      },
+      "baseRate" : 1.5,
+      "id" : "capital-one-quicksilver",
+      "issuer" : {
+        "id" : "capital-one",
+        "name" : "Capital One"
+      },
+      "name" : "Capital One Quicksilver",
+      "network" : "mastercard",
+      "notes" : [
+        "Hotels, vacation rentals and rental cars booked through Capital One Travel, and Capital One Entertainment tickets, earn 5%. The app cannot tell those bookings apart, so they are not counted.",
+        "Mastercard: not accepted in Costco warehouses. No annual fee and no foreign transaction fee."
+      ],
+      "provenance" : {
+        "isUserEntered" : false,
+        "lastVerified" : "2026-12-15",
+        "sources" : [
+          {
+            "title" : "Capital One Quicksilver product page",
+            "url" : "https://www.capitalone.com/credit-cards/quicksilver/"
+          }
+        ]
+      },
+      "redemptionNote" : "Cash back in any amount; it does not expire while the account is open.",
+      "rules" : [
+
+      ],
+      "status" : "current"
+    },
+    {
+      "annualFee" : 0,
+      "art" : {
+        "endHex" : "#4A070B",
+        "startHex" : "#B5121B"
+      },
+      "baseRate" : 2,
+      "id" : "wells-fargo-active-cash",
+      "issuer" : {
+        "id" : "wells-fargo",
+        "name" : "Wells Fargo"
+      },
+      "name" : "Wells Fargo Active Cash",
+      "network" : "visa",
+      "notes" : [
+        "2% on every purchase, with no categories, caps or activation.",
+        "Visa: accepted in Costco warehouses. 3% foreign transaction fee."
+      ],
+      "provenance" : {
+        "isUserEntered" : false,
+        "lastVerified" : "2026-12-15",
+        "sources" : [
+          {
+            "title" : "Wells Fargo Active Cash product page",
+            "url" : "https://creditcards.wellsfargo.com/active-cash-credit-card/"
+          }
+        ]
+      },
+      "redemptionNote" : "Cash rewards that do not expire while the account is open; they can be applied to past purchases of $1 or more.",
+      "rules" : [
+
+      ],
+      "status" : "current"
+    },
+    {
+      "annualFee" : 0,
+      "art" : {
+        "endHex" : "#012169",
+        "label" : "BofA",
+        "startHex" : "#C8102E"
+      },
+      "baseRate" : 1,
+      "choices" : [
+        {
+          "cap" : {
+            "amount" : 2500,
+            "basis" : "spend",
+            "groupID" : "combined",
+            "period" : "quarter",
+            "periodNote" : "Bank of America says “each quarter”; calendar quarters are assumed."
+          },
+          "defaultOptionID" : "gas",
+          "id" : "choice",
+          "isAutomatic" : false,
+          "note" : "Shares the $2,500 quarterly allowance with grocery stores and wholesale clubs, then 1%. Change it once a calendar month in Bank of America's app; it stays until you do.",
+          "options" : [
+            {
+              "id" : "gas",
+              "match" : {
+                "categories" : [
+                  "gas",
+                  "ev-charging"
+                ]
+              },
+              "note" : "Gas stations and EV charging. Charging billed by parking lots does not count.",
+              "title" : "Gas and EV charging"
+            },
+            {
+              "id" : "online",
+              "match" : {
+                "channels" : [
+                  "online"
+                ],
+                "excludedCategories" : [
+                  "utilities",
+                  "insurance",
+                  "medical",
+                  "charity"
+                ],
+                "exclusionNote" : "Bank of America's online shopping category excludes utilities, insurance, medical and other non-retail services."
+              },
+              "note" : "Purchases made on a website or app, including cable, internet, phone plans and streaming paid online.",
+              "title" : "Online shopping"
+            },
+            {
+              "id" : "dining",
+              "match" : {
+                "categories" : [
+                  "restaurants"
+                ]
+              },
+              "title" : "Dining"
+            },
+            {
+              "id" : "travel",
+              "match" : {
+                "categories" : [
+                  "travel",
+                  "transit",
+                  "rideshare",
+                  "parking-tolls"
+                ]
+              },
+              "note" : "Airlines, hotels, cruises, car rental, travel agencies, transit, rideshare, tolls and parking. Amusement parks and attractions also count.",
+              "title" : "Travel"
+            },
+            {
+              "id" : "drugstores",
+              "match" : {
+                "categories" : [
+                  "drugstores"
+                ]
+              },
+              "title" : "Drug stores"
+            },
+            {
+              "id" : "home",
+              "match" : {
+                "categories" : [
+                  "home-improvement",
+                  "furniture"
+                ]
+              },
+              "title" : "Home improvement and furnishings"
+            }
+          ],
+          "rate" : 3,
+          "renewal" : "until-changed",
+          "title" : "3% choice category"
+        }
+      ],
+      "id" : "bofa-customized-cash",
+      "issuer" : {
+        "id" : "bank-of-america",
+        "name" : "Bank of America"
+      },
+      "name" : "Customized Cash Rewards",
+      "network" : "visa",
+      "notes" : [
+        "New accounts earn 6% in the choice category for the first year. That bonus is not counted; add a rule on this card if it applies to you.",
+        "BofA Rewards members earn 10% to 75% more on all cash back, depending on their balances. That boost is not counted.",
+        "Visa: accepted in Costco warehouses, where the 2% wholesale club rate applies. 3% foreign transaction fee."
+      ],
+      "provenance" : {
+        "isUserEntered" : false,
+        "lastVerified" : "2026-12-15",
+        "sources" : [
+          {
+            "title" : "Bank of America Customized Cash Rewards product page",
+            "url" : "https://www.bankofamerica.com/credit-cards/products/cash-back-credit-card/"
+          },
+          {
+            "title" : "Bank of America: choice category definitions",
+            "url" : "https://www.bankofamerica.com/credit-cards/products/cash-back-credit-card/cash-back-category-choices/"
+          },
+          {
+            "title" : "Bank of America: BofA Rewards boost",
+            "url" : "https://www.bankofamerica.com/bofa-rewards/increasing-bofa-rewards-with-credit-cards/"
+          },
+          {
+            "title" : "CNBC Select: Customized Cash Rewards review (fees, redemption)",
+            "url" : "https://www.cnbc.com/select/bank-of-america-customized-cash-rewards-credit-card-review/"
+          }
+        ]
+      },
+      "redemptionNote" : "Cash rewards as a statement credit or a deposit to a Bank of America account, with no minimum ($25 for a check).",
+      "rules" : [
+        {
+          "cap" : {
+            "amount" : 2500,
+            "basis" : "spend",
+            "groupID" : "combined",
+            "period" : "quarter",
+            "periodNote" : "Bank of America says “each quarter”; calendar quarters are assumed."
+          },
+          "id" : "bofa-grocery-wholesale",
+          "match" : {
+            "categories" : [
+              "groceries",
+              "wholesale-clubs"
+            ]
+          },
+          "note" : "Shares the $2,500 quarterly allowance with the choice category, then 1%.",
+          "rate" : 2,
+          "title" : "Grocery stores and wholesale clubs"
+        }
+      ],
+      "status" : "current"
+    },
+    {
+      "annualFee" : 0,
+      "art" : {
+        "endHex" : "#0A1C44",
+        "label" : "U.S. Bank",
+        "startHex" : "#1B3F8B"
+      },
+      "baseRate" : 1,
+      "choices" : [
+        {
+          "cap" : {
+            "amount" : 2000,
+            "basis" : "spend",
+            "groupID" : "five-percent",
+            "period" : "quarter"
+          },
+          "id" : "five-first",
+          "isAutomatic" : false,
+          "note" : "5% on a combined $2,000 a quarter across both 5% categories, then 1%. U.S. Bank asks you to choose every quarter, in its app or online banking; without a choice everything earns 1% that quarter. The list of categories can change each quarter.",
+          "options" : [
+            {
+              "id" : "cell-phone",
+              "match" : {
+                "categories" : [
+                  "phone-internet-cable"
+                ]
+              },
+              "note" : "Wireless carriers. The app cannot tell a phone bill from home internet billed by the same company.",
+              "title" : "Cell phone providers"
+            },
+            {
+              "id" : "department-stores",
+              "match" : {
+                "categories" : [
+                  "department-stores"
+                ],
+                "excludedMerchantTags" : [
+                  "superstore",
+                  "warehouse-club"
+                ]
+              },
+              "title" : "Department stores"
+            },
+            {
+              "id" : "electronics",
+              "match" : {
+                "categories" : [
+                  "electronics"
+                ]
+              },
+              "title" : "Electronics stores"
+            },
+            {
+              "id" : "fast-food",
+              "match" : {
+                "categories" : [
+                  "fast-food"
+                ]
+              },
+              "title" : "Fast food"
+            },
+            {
+              "id" : "furniture",
+              "match" : {
+                "categories" : [
+                  "furniture"
+                ]
+              },
+              "title" : "Furniture stores"
+            },
+            {
+              "id" : "ground-transportation",
+              "match" : {
+                "categories" : [
+                  "transit",
+                  "rideshare",
+                  "parking-tolls"
+                ]
+              },
+              "note" : "Transit, taxis and rideshare.",
+              "title" : "Ground transportation"
+            },
+            {
+              "id" : "fitness",
+              "match" : {
+                "categories" : [
+                  "fitness"
+                ]
+              },
+              "title" : "Gyms and fitness centers"
+            },
+            {
+              "id" : "utilities",
+              "match" : {
+                "categories" : [
+                  "utilities"
+                ]
+              },
+              "title" : "Home utilities"
+            },
+            {
+              "id" : "movie-theaters",
+              "match" : {
+                "categories" : [
+                  "movie-theaters"
+                ]
+              },
+              "title" : "Movie theaters"
+            },
+            {
+              "id" : "clothing",
+              "match" : {
+                "categories" : [
+                  "apparel"
+                ]
+              },
+              "title" : "Select clothing stores"
+            },
+            {
+              "id" : "sporting-goods",
+              "match" : {
+                "categories" : [
+                  "sporting-goods"
+                ]
+              },
+              "title" : "Sporting goods stores"
+            },
+            {
+              "id" : "tv-internet-streaming",
+              "match" : {
+                "categories" : [
+                  "phone-internet-cable",
+                  "streaming"
+                ]
+              },
+              "title" : "TV, internet and streaming"
+            }
+          ],
+          "rate" : 5,
+          "renewal" : "quarterly",
+          "title" : "first 5% category"
+        },
+        {
+          "cap" : {
+            "amount" : 2000,
+            "basis" : "spend",
+            "groupID" : "five-percent",
+            "period" : "quarter"
+          },
+          "id" : "five-second",
+          "isAutomatic" : false,
+          "note" : "Shares the $2,000 quarterly allowance with the first 5% category.",
+          "options" : [
+            {
+              "id" : "cell-phone",
+              "match" : {
+                "categories" : [
+                  "phone-internet-cable"
+                ]
+              },
+              "note" : "Wireless carriers. The app cannot tell a phone bill from home internet billed by the same company.",
+              "title" : "Cell phone providers"
+            },
+            {
+              "id" : "department-stores",
+              "match" : {
+                "categories" : [
+                  "department-stores"
+                ],
+                "excludedMerchantTags" : [
+                  "superstore",
+                  "warehouse-club"
+                ]
+              },
+              "title" : "Department stores"
+            },
+            {
+              "id" : "electronics",
+              "match" : {
+                "categories" : [
+                  "electronics"
+                ]
+              },
+              "title" : "Electronics stores"
+            },
+            {
+              "id" : "fast-food",
+              "match" : {
+                "categories" : [
+                  "fast-food"
+                ]
+              },
+              "title" : "Fast food"
+            },
+            {
+              "id" : "furniture",
+              "match" : {
+                "categories" : [
+                  "furniture"
+                ]
+              },
+              "title" : "Furniture stores"
+            },
+            {
+              "id" : "ground-transportation",
+              "match" : {
+                "categories" : [
+                  "transit",
+                  "rideshare",
+                  "parking-tolls"
+                ]
+              },
+              "note" : "Transit, taxis and rideshare.",
+              "title" : "Ground transportation"
+            },
+            {
+              "id" : "fitness",
+              "match" : {
+                "categories" : [
+                  "fitness"
+                ]
+              },
+              "title" : "Gyms and fitness centers"
+            },
+            {
+              "id" : "utilities",
+              "match" : {
+                "categories" : [
+                  "utilities"
+                ]
+              },
+              "title" : "Home utilities"
+            },
+            {
+              "id" : "movie-theaters",
+              "match" : {
+                "categories" : [
+                  "movie-theaters"
+                ]
+              },
+              "title" : "Movie theaters"
+            },
+            {
+              "id" : "clothing",
+              "match" : {
+                "categories" : [
+                  "apparel"
+                ]
+              },
+              "title" : "Select clothing stores"
+            },
+            {
+              "id" : "sporting-goods",
+              "match" : {
+                "categories" : [
+                  "sporting-goods"
+                ]
+              },
+              "title" : "Sporting goods stores"
+            },
+            {
+              "id" : "tv-internet-streaming",
+              "match" : {
+                "categories" : [
+                  "phone-internet-cable",
+                  "streaming"
+                ]
+              },
+              "title" : "TV, internet and streaming"
+            }
+          ],
+          "rate" : 5,
+          "renewal" : "quarterly",
+          "title" : "second 5% category"
+        },
+        {
+          "id" : "everyday",
+          "isAutomatic" : false,
+          "note" : "2% with no limit. U.S. Bank asks you to choose every quarter, in its app or online banking; without a choice everything earns 1% that quarter. The list of categories can change each quarter.",
+          "options" : [
+            {
+              "id" : "grocery",
+              "match" : {
+                "categories" : [
+                  "groceries"
+                ],
+                "excludedMerchantTags" : [
+                  "superstore",
+                  "warehouse-club"
+                ],
+                "exclusionNote" : "U.S. Bank: grocery purchases at discount stores, supercenters and wholesale clubs earn 1%."
+              },
+              "title" : "Grocery stores and grocery delivery"
+            },
+            {
+              "id" : "restaurants",
+              "match" : {
+                "categories" : [
+                  "restaurants"
+                ]
+              },
+              "title" : "Restaurants"
+            },
+            {
+              "id" : "gas",
+              "match" : {
+                "categories" : [
+                  "gas",
+                  "ev-charging"
+                ],
+                "excludedMerchantTags" : [
+                  "warehouse-club-fuel",
+                  "supermarket-fuel",
+                  "superstore-fuel"
+                ],
+                "exclusionNote" : "U.S. Bank: gas and EV charging at supercenters, wholesale clubs and grocery stores earn 1%."
+              },
+              "title" : "Gas stations and EV charging"
+            }
+          ],
+          "rate" : 2,
+          "renewal" : "quarterly",
+          "title" : "2% everyday category"
+        }
+      ],
+      "id" : "us-bank-cash-plus",
+      "issuer" : {
+        "id" : "us-bank",
+        "name" : "U.S. Bank"
+      },
+      "name" : "U.S. Bank Cash+",
+      "network" : "visa",
+      "notes" : [
+        "Prepaid air, hotel and car bookings in the U.S. Bank Travel Center earn 5%. The app cannot tell those bookings apart, so they are not counted.",
+        "Visa: accepted in Costco warehouses. 3% foreign transaction fee."
+      ],
+      "provenance" : {
+        "isUserEntered" : false,
+        "lastVerified" : "2026-12-15",
+        "sources" : [
+          {
+            "title" : "U.S. Bank Cash+ product page and terms",
+            "url" : "https://www.usbank.com/credit-cards/cash-plus-visa-signature-credit-card.html"
+          },
+          {
+            "title" : "US Credit Card Guide: U.S. Bank Cash+ (May 3, 2026)",
+            "url" : "https://www.uscreditcardguide.com/us-bank-cash-plus-credit-card/"
+          }
+        ]
+      },
+      "redemptionNote" : "Cash rewards as a statement credit or deposit to a U.S. Bank account. They expire 36 months after the billing cycle they were earned in.",
+      "rules" : [
+
+      ],
+      "status" : "current"
+    },
+    {
+      "annualFee" : 0,
+      "art" : {
+        "endHex" : "#0F1620",
+        "label" : "Prime",
+        "startHex" : "#2F3E52"
+      },
+      "baseRate" : 1,
+      "id" : "prime-visa",
+      "issuer" : {
+        "id" : "chase",
+        "name" : "Chase"
+      },
+      "name" : "Prime Visa",
+      "network" : "visa",
+      "notes" : [
+        "Visa: accepted in Costco warehouses. No annual fee beyond the Prime membership, and no foreign transaction fee.",
+        "Rotating Prime Card Bonus offers (10% or more on selected Amazon items) are promotions and are not counted."
+      ],
+      "provenance" : {
+        "isUserEntered" : false,
+        "lastVerified" : "2026-12-15",
+        "sources" : [
+          {
+            "title" : "Chase: Prime Visa offer details",
+            "url" : "https://creditcards.chase.com/cash-back-credit-cards/amazon-prime-rewards"
+          },
+          {
+            "title" : "Amazon: Prime Visa benefits and eligible purchases",
+            "url" : "https://www.amazon.com/primevisa/benefits"
+          }
+        ]
+      },
+      "redemptionNote" : "Points worth 1 cent each, usable at Amazon checkout with no minimum or as cash back through Chase.",
+      "rules" : [
+        {
+          "id" : "prime-amazon",
+          "match" : {
+            "merchants" : [
+              "amazon",
+              "whole-foods",
+              "audible",
+              "amazon-prime-video"
+            ]
+          },
+          "note" : "Amazon.com (including Marketplace sellers and digital purchases), Whole Foods Market, Audible, Amazon Fresh and Shopbop. Other sites using Amazon Pay, international Amazon sites, and Whole Foods orders through Instacart or Shipt are not included.",
+          "rate" : 5,
+          "title" : "Amazon and Whole Foods Market"
+        },
+        {
+          "id" : "prime-chase-travel",
+          "match" : {
+            "merchants" : [
+              "chase-travel"
+            ]
+          },
+          "note" : "Prepaid travel booked on chasetravel.com or by phone.",
+          "rate" : 5,
+          "title" : "Travel booked through Chase Travel"
+        },
+        {
+          "id" : "prime-gas",
+          "match" : {
+            "categories" : [
+              "gas"
+            ]
+          },
+          "note" : "Excludes truck stops and marinas. Chase does not say whether warehouse-club pumps count.",
+          "rate" : 2,
+          "title" : "Gas stations"
+        },
+        {
+          "id" : "prime-restaurants",
+          "match" : {
+            "categories" : [
+              "restaurants"
+            ]
+          },
+          "note" : "Bakeries, caterers and meal-kit services are not included. Delivery and takeout count only when they post under a restaurant code.",
+          "rate" : 2,
+          "title" : "Restaurants"
+        },
+        {
+          "id" : "prime-transit",
+          "match" : {
+            "categories" : [
+              "transit",
+              "rideshare",
+              "parking-tolls"
+            ]
+          },
+          "note" : "Trains, buses, taxis, rideshare, ferries, tolls and parking. Airlines, car rental and bike or scooter rentals are not included.",
+          "rate" : 2,
+          "title" : "Local transit and commuting"
+        }
+      ],
+      "status" : "current",
+      "statusNote" : "Assumes an eligible Amazon Prime membership. Without one, Amazon, Whole Foods and Chase Travel earn 3%; change those rules on this card if so."
     }
   ],
   "issuerRules" : [
@@ -2001,6 +3240,57 @@
       "source" : "https://www.discover.com/credit-cards/cash-back/cashback-calendar.html",
       "verification" : "issuer-terms",
       "whenCategory" : "streaming"
+    },
+    {
+      "doubtFor" : [
+        "streaming"
+      ],
+      "id" : "amex-streaming-named",
+      "issuerID" : "amex",
+      "note" : "American Express pays its streaming rate only on the services it names; this one is not on the list the app knows, so it may earn 1%.",
+      "source" : "https://www.americanexpress.com/us/content/rewards-info/retail.html",
+      "verification" : "issuer-terms",
+      "whenCategory" : "streaming"
+    },
+    {
+      "cardIDs" : [
+        "citi-custom-cash"
+      ],
+      "doubtFor" : [
+        "streaming"
+      ],
+      "id" : "citi-custom-cash-streaming",
+      "issuerID" : "citi",
+      "note" : "Citi Custom Cash counts only the streaming services Citi names, and the current list could not be checked.",
+      "source" : "https://www.citi.com/credit-cards/citi-custom-cash-credit-card",
+      "verification" : "reported",
+      "whenCategory" : "streaming"
+    },
+    {
+      "confirmFor" : [
+        "groceries"
+      ],
+      "id" : "us-bank-grocery-delivery",
+      "issuerID" : "us-bank",
+      "note" : "U.S. Bank's 2% grocery choice names grocery delivery.",
+      "source" : "https://www.usbank.com/credit-cards/cash-plus-visa-signature-credit-card.html",
+      "verification" : "issuer-terms",
+      "whenCategory" : "grocery-delivery"
+    },
+    {
+      "excludeFrom" : [
+        "groceries"
+      ],
+      "id" : "amex-store-supermarkets",
+      "issuerID" : "amex",
+      "merchantTags" : [
+        "superstore",
+        "warehouse-club",
+        "convenience-store"
+      ],
+      "note" : "American Express does not count superstores, warehouse clubs or convenience stores as supermarkets.",
+      "source" : "https://www.americanexpress.com/us/content/rewards-info/retail.html",
+      "verification" : "issuer-terms"
     }
   ],
   "merchants" : [
@@ -3830,8 +5120,8 @@
       "name" : "United Way"
     }
   ],
-  "notes" : "Chase Freedom (legacy), Chase Freedom Flex, Chase Freedom Unlimited, Discover it Cash Back, Costco Anywhere Visa by Citi, Wells Fargo Cash Wise Visa (legacy), Apple Card.",
-  "publishedOn" : "2026-12-14",
-  "revision" : 20261214,
+  "notes" : "Chase Freedom (legacy), Chase Freedom Flex, Chase Freedom Unlimited, Discover it Cash Back, Costco Anywhere Visa by Citi, Wells Fargo Cash Wise Visa (legacy), Apple Card. Added December 15, 2026: Amex Blue Cash Preferred and Blue Cash Everyday, Citi Double Cash, Citi Custom Cash (closed to applicants), Capital One Savor and Quicksilver, Wells Fargo Active Cash, Bank of America Customized Cash Rewards, U.S. Bank Cash+, Prime Visa.",
+  "publishedOn" : "2026-12-15",
+  "revision" : 20261215,
   "schemaVersion" : 1
 }
