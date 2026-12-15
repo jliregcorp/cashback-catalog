@@ -1,0 +1,3837 @@
+{
+  "cards" : [
+    {
+      "annualFee" : 0,
+      "art" : {
+        "endHex" : "#0A3A68",
+        "startHex" : "#1C74BC"
+      },
+      "baseRate" : 1,
+      "id" : "chase-freedom",
+      "issuer" : {
+        "id" : "chase",
+        "name" : "Chase"
+      },
+      "name" : "Chase Freedom",
+      "network" : "visa",
+      "notes" : [
+        "Shares the same quarterly calendar as Chase Freedom Flex."
+      ],
+      "provenance" : {
+        "isUserEntered" : false,
+        "lastVerified" : "2026-12-14",
+        "sources" : [
+          {
+            "title" : "Chase Freedom 5% calendar and FAQ",
+            "url" : "https://www.chase.com/personal/credit-cards/freedom/freedomfive-learnmore"
+          },
+          {
+            "title" : "Chase Freedom rewards program agreement",
+            "url" : "https://asset.chase.com/content/dam/card/rulesregulations/en/RPA0404_Web.pdf"
+          },
+          {
+            "title" : "Chase quarterly activation",
+            "url" : "https://www.chasebonus.com/"
+          },
+          {
+            "title" : "Chase rewards category FAQ",
+            "url" : "https://www.chase.com/personal/credit-cards/rewards-category-faq"
+          }
+        ]
+      },
+      "redemptionNote" : "Earned as Chase Ultimate Rewards points: 100 points for each $1 of cash back.",
+      "rotating" : {
+        "activationRequired" : true,
+        "activationRetroactive" : true,
+        "capAmount" : 1500,
+        "capGroupID" : "rotating",
+        "capPeriod" : "quarter",
+        "note" : "5% on up to $1,500 in combined purchases in the quarter's categories, then 1%. Activation is required each quarter and covers the whole quarter if done by the deadline.",
+        "periods" : [
+          {
+            "activationDeadline" : "2025-03-14",
+            "activationOpens" : "2024-12-15",
+            "categories" : [
+              {
+                "match" : {
+                  "merchants" : [
+                    "norwegian-cruise-line"
+                  ]
+                },
+                "note" : "Direct bookings only.",
+                "title" : "Norwegian Cruise Line"
+              },
+              {
+                "match" : {
+                  "categories" : [
+                    "groceries"
+                  ],
+                  "excludedMerchantTags" : [
+                    "superstore",
+                    "warehouse-club"
+                  ],
+                  "excludedMerchants" : [
+                    "walmart",
+                    "target"
+                  ],
+                  "exclusionNote" : "Chase's grocery category excludes Walmart, Target, warehouse clubs and discount stores."
+                },
+                "title" : "Grocery stores"
+              },
+              {
+                "match" : {
+                  "categories" : [
+                    "fitness"
+                  ]
+                },
+                "title" : "Fitness clubs"
+              },
+              {
+                "match" : {
+                  "categories" : [
+                    "personal-care"
+                  ]
+                },
+                "title" : "Hair, nails and spa services"
+              }
+            ],
+            "id" : "2025-Q1",
+            "range" : {
+              "end" : "2025-03-31",
+              "start" : "2025-01-01"
+            },
+            "source" : "https://media.chase.com/news/chase-freedom-2025-q1-categories",
+            "status" : "confirmed",
+            "verifiedOn" : "2026-12-14"
+          },
+          {
+            "activationDeadline" : "2025-06-14",
+            "activationOpens" : "2025-03-15",
+            "categories" : [
+              {
+                "match" : {
+                  "merchants" : [
+                    "amazon",
+                    "whole-foods"
+                  ]
+                },
+                "note" : "Excludes merchants that only use Amazon Pay and international Amazon sites.",
+                "title" : "Amazon and Whole Foods Market"
+              },
+              {
+                "match" : {
+                  "categories" : [
+                    "streaming"
+                  ],
+                  "merchants" : [
+                    "apple-music",
+                    "apple-tv",
+                    "disney-plus",
+                    "espn-plus",
+                    "fubo",
+                    "max",
+                    "hulu",
+                    "netflix",
+                    "pandora",
+                    "paramount-plus",
+                    "peacock",
+                    "siriusxm",
+                    "sling-tv",
+                    "spotify",
+                    "youtube-premium",
+                    "youtube-tv",
+                    "fandango-at-home"
+                  ]
+                },
+                "note" : "Only the services Chase names.",
+                "title" : "Select streaming services"
+              }
+            ],
+            "id" : "2025-Q2",
+            "note" : "Internet, cable and phone services also earned 5% from June 1 to June 30, 2025.",
+            "range" : {
+              "end" : "2025-06-30",
+              "start" : "2025-04-01"
+            },
+            "source" : "https://media.chase.com/news/chase-freedom-2025-q2-categories",
+            "status" : "confirmed",
+            "verifiedOn" : "2026-12-14"
+          },
+          {
+            "activationDeadline" : "2025-09-14",
+            "activationOpens" : "2025-06-15",
+            "categories" : [
+              {
+                "match" : {
+                  "merchants" : [
+                    "instacart"
+                  ]
+                },
+                "note" : "Restaurant orders through Instacart are not eligible.",
+                "title" : "Instacart"
+              },
+              {
+                "match" : {
+                  "categories" : [
+                    "entertainment"
+                  ],
+                  "excludedCategories" : [
+                    "movie-theaters"
+                  ],
+                  "exclusionNote" : "Chase's live entertainment category excludes movie theaters."
+                },
+                "note" : "Excludes movie theaters, casinos and bowling.",
+                "title" : "Select live entertainment"
+              },
+              {
+                "match" : {
+                  "categories" : [
+                    "gas",
+                    "ev-charging"
+                  ]
+                },
+                "title" : "Gas stations and EV charging"
+              }
+            ],
+            "id" : "2025-Q3",
+            "range" : {
+              "end" : "2025-09-30",
+              "start" : "2025-07-01"
+            },
+            "source" : "https://media.chase.com/news/chase-freedom-2025-q3-categories",
+            "status" : "confirmed",
+            "verifiedOn" : "2026-12-14"
+          },
+          {
+            "activationDeadline" : "2025-12-14",
+            "activationOpens" : "2025-09-15",
+            "categories" : [
+              {
+                "match" : {
+                  "merchants" : [
+                    "chase-travel"
+                  ]
+                },
+                "note" : "Prepaid bookings made through Chase Travel.",
+                "title" : "Chase Travel"
+              },
+              {
+                "match" : {
+                  "categories" : [
+                    "department-stores"
+                  ],
+                  "excludedMerchantTags" : [
+                    "superstore",
+                    "warehouse-club"
+                  ],
+                  "exclusionNote" : "Chase's department store category excludes supercenters and discount stores."
+                },
+                "title" : "Department stores"
+              },
+              {
+                "match" : {
+                  "merchants" : [
+                    "old-navy"
+                  ]
+                },
+                "note" : "Other Gap Inc. brands are not included.",
+                "title" : "Old Navy"
+              }
+            ],
+            "id" : "2025-Q4",
+            "note" : "PayPal purchases also earned 5% from December 1 to December 31, 2025.",
+            "range" : {
+              "end" : "2025-12-31",
+              "start" : "2025-10-01"
+            },
+            "source" : "https://media.chase.com/news/chase-freedom-2025-q4-categories",
+            "status" : "confirmed",
+            "verifiedOn" : "2026-12-14"
+          },
+          {
+            "activationDeadline" : "2026-03-14",
+            "activationOpens" : "2025-12-15",
+            "categories" : [
+              {
+                "match" : {
+                  "categories" : [
+                    "restaurants"
+                  ]
+                },
+                "note" : "Bakeries, caterers and meal-kit services are not included. Delivery and takeout count only when they post under a restaurant code.",
+                "title" : "Dining"
+              },
+              {
+                "match" : {
+                  "merchants" : [
+                    "american-heart-association"
+                  ]
+                },
+                "note" : "National organisation only; local chapters may not qualify.",
+                "title" : "American Heart Association"
+              },
+              {
+                "match" : {
+                  "merchants" : [
+                    "norwegian-cruise-line"
+                  ]
+                },
+                "note" : "Direct bookings only.",
+                "title" : "Norwegian Cruise Line"
+              }
+            ],
+            "id" : "2026-Q1",
+            "range" : {
+              "end" : "2026-03-31",
+              "start" : "2026-01-01"
+            },
+            "source" : "https://media.chase.com/news/chase-freedom-2026-q1-categories",
+            "status" : "confirmed",
+            "verifiedOn" : "2026-12-14"
+          },
+          {
+            "activationDeadline" : "2026-06-14",
+            "activationOpens" : "2026-03-15",
+            "categories" : [
+              {
+                "match" : {
+                  "merchants" : [
+                    "amazon",
+                    "whole-foods"
+                  ]
+                },
+                "note" : "Excludes merchants that only use Amazon Pay and international Amazon sites.",
+                "title" : "Amazon and Whole Foods Market"
+              },
+              {
+                "match" : {
+                  "merchants" : [
+                    "chase-travel"
+                  ]
+                },
+                "note" : "Prepaid bookings made through Chase Travel.",
+                "title" : "Chase Travel"
+              },
+              {
+                "match" : {
+                  "merchants" : [
+                    "feeding-america"
+                  ]
+                },
+                "note" : "National organisation only.",
+                "title" : "Feeding America"
+              }
+            ],
+            "id" : "2026-Q2",
+            "range" : {
+              "end" : "2026-06-30",
+              "start" : "2026-04-01"
+            },
+            "source" : "https://media.chase.com/news/chase-freedom-2026-q2-categories",
+            "status" : "confirmed",
+            "verifiedOn" : "2026-12-14"
+          },
+          {
+            "activationDeadline" : "2026-09-14",
+            "activationOpens" : "2026-06-15",
+            "categories" : [
+              {
+                "match" : {
+                  "categories" : [
+                    "gas",
+                    "ev-charging"
+                  ]
+                },
+                "note" : "Excludes truck stops, marinas and home EV charging.",
+                "title" : "Gas stations and EV charging"
+              },
+              {
+                "match" : {
+                  "categories" : [
+                    "transit"
+                  ]
+                },
+                "note" : "Excludes taxis, limousines, rideshare and airlines.",
+                "title" : "Public transit"
+              },
+              {
+                "match" : {
+                  "categories" : [
+                    "entertainment"
+                  ],
+                  "excludedCategories" : [
+                    "movie-theaters"
+                  ],
+                  "exclusionNote" : "Chase's live entertainment category excludes movie theaters."
+                },
+                "note" : "Excludes movie theaters and casinos.",
+                "title" : "Select live entertainment"
+              },
+              {
+                "match" : {
+                  "merchants" : [
+                    "united-way"
+                  ]
+                },
+                "note" : "Some local United Ways may not qualify.",
+                "title" : "United Way"
+              }
+            ],
+            "id" : "2026-Q3",
+            "range" : {
+              "end" : "2026-09-30",
+              "start" : "2026-07-01"
+            },
+            "source" : "https://media.chase.com/news/chase-freedom-2026-q3-categories",
+            "status" : "confirmed",
+            "verifiedOn" : "2026-12-14"
+          },
+          {
+            "activationDeadline" : "2026-12-14",
+            "activationOpens" : "2026-09-15",
+            "categories" : [
+              {
+                "match" : {
+                  "categories" : [
+                    "groceries"
+                  ],
+                  "excludedMerchantTags" : [
+                    "superstore",
+                    "warehouse-club"
+                  ],
+                  "excludedMerchants" : [
+                    "walmart",
+                    "target"
+                  ],
+                  "exclusionNote" : "Chase's grocery category excludes Walmart, Target, warehouse clubs and discount stores."
+                },
+                "title" : "Grocery stores (excluding Walmart and Target)"
+              },
+              {
+                "match" : {
+                  "categories" : [
+                    "restaurants"
+                  ]
+                },
+                "note" : "Bakeries, caterers and meal-kit services are not included. Delivery and takeout count only when they post under a restaurant code.",
+                "title" : "Dining"
+              },
+              {
+                "match" : {
+                  "merchants" : [
+                    "american-red-cross"
+                  ]
+                },
+                "note" : "National organisation only; local chapters may not qualify.",
+                "title" : "American Red Cross"
+              }
+            ],
+            "id" : "2026-Q4",
+            "range" : {
+              "end" : "2026-12-31",
+              "start" : "2026-10-01"
+            },
+            "source" : "https://media.chase.com/news/chase-freedom-2026-q4-categories",
+            "status" : "confirmed",
+            "verifiedOn" : "2026-12-14"
+          },
+          {
+            "activationDeadline" : "2027-03-14",
+            "activationOpens" : "2026-12-15",
+            "categories" : [
+              {
+                "match" : {
+                  "categories" : [
+                    "groceries"
+                  ],
+                  "excludedMerchantTags" : [
+                    "superstore",
+                    "warehouse-club"
+                  ],
+                  "excludedMerchants" : [
+                    "walmart",
+                    "target"
+                  ],
+                  "exclusionNote" : "Chase's grocery category excludes Walmart, Target, warehouse clubs and discount stores."
+                },
+                "title" : "Grocery stores (excluding Walmart and Target)"
+              },
+              {
+                "match" : {
+                  "categories" : [
+                    "streaming"
+                  ],
+                  "merchants" : [
+                    "apple-music",
+                    "apple-tv",
+                    "disney-plus",
+                    "espn-plus",
+                    "fubo",
+                    "max",
+                    "hulu",
+                    "netflix",
+                    "pandora",
+                    "paramount-plus",
+                    "peacock",
+                    "siriusxm",
+                    "sling-tv",
+                    "spotify",
+                    "youtube-premium",
+                    "youtube-tv",
+                    "fandango-at-home"
+                  ]
+                },
+                "note" : "Only the services Chase names.",
+                "title" : "Top streaming services"
+              }
+            ],
+            "id" : "2027-Q1",
+            "note" : "Chase has not yet published the activation deadline; March 14, 2027 follows its usual pattern.",
+            "range" : {
+              "end" : "2027-03-31",
+              "start" : "2027-01-01"
+            },
+            "source" : "https://www.chase.com/personal/credit-cards/freedom/flex-learnmore",
+            "status" : "confirmed",
+            "verifiedOn" : "2026-12-14"
+          }
+        ],
+        "rate" : 5,
+        "title" : "5% quarterly categories"
+      },
+      "rules" : [
+
+      ],
+      "status" : "legacy",
+      "statusNote" : "Closed to new applicants since September 15, 2020. Unlike Freedom Flex, it has no standing 3% dining, 3% drugstore or 5% Chase Travel rates: only 1% plus the quarterly 5% categories. Most were issued as Visa, so it can be used at Costco, which Freedom Flex (Mastercard) cannot.",
+      "successorID" : "chase-freedom-flex"
+    },
+    {
+      "annualFee" : 0,
+      "art" : {
+        "endHex" : "#1B5C99",
+        "startHex" : "#3D9BE0"
+      },
+      "baseRate" : 1,
+      "id" : "chase-freedom-flex",
+      "issuer" : {
+        "id" : "chase",
+        "name" : "Chase"
+      },
+      "name" : "Chase Freedom Flex",
+      "network" : "mastercard",
+      "notes" : [
+        "Mastercard: not accepted in Costco warehouses."
+      ],
+      "provenance" : {
+        "isUserEntered" : false,
+        "lastVerified" : "2026-12-14",
+        "sources" : [
+          {
+            "title" : "Chase Freedom Flex product page",
+            "url" : "https://creditcards.chase.com/cash-back-credit-cards/freedom/flex"
+          },
+          {
+            "title" : "Chase Freedom Flex calendar and FAQ",
+            "url" : "https://www.chase.com/personal/credit-cards/freedom/flex-learnmore"
+          },
+          {
+            "title" : "Chase Freedom Flex rewards program agreement",
+            "url" : "https://asset.chase.com/content/dam/card/rulesregulations/en/RPA0534_Web.pdf"
+          },
+          {
+            "title" : "Chase rewards category FAQ",
+            "url" : "https://www.chase.com/personal/credit-cards/rewards-category-faq"
+          }
+        ]
+      },
+      "redemptionNote" : "Earned as Chase Ultimate Rewards points: 100 points for each $1 of cash back.",
+      "rotating" : {
+        "activationRequired" : true,
+        "activationRetroactive" : true,
+        "capAmount" : 1500,
+        "capGroupID" : "rotating",
+        "capPeriod" : "quarter",
+        "note" : "5% on up to $1,500 in combined purchases in the quarter's categories, then 1%. Activation is required each quarter and covers the whole quarter if done by the deadline.",
+        "periods" : [
+          {
+            "activationDeadline" : "2025-03-14",
+            "activationOpens" : "2024-12-15",
+            "categories" : [
+              {
+                "match" : {
+                  "merchants" : [
+                    "norwegian-cruise-line"
+                  ]
+                },
+                "note" : "Direct bookings only.",
+                "title" : "Norwegian Cruise Line"
+              },
+              {
+                "match" : {
+                  "categories" : [
+                    "groceries"
+                  ],
+                  "excludedMerchantTags" : [
+                    "superstore",
+                    "warehouse-club"
+                  ],
+                  "excludedMerchants" : [
+                    "walmart",
+                    "target"
+                  ],
+                  "exclusionNote" : "Chase's grocery category excludes Walmart, Target, warehouse clubs and discount stores."
+                },
+                "title" : "Grocery stores"
+              },
+              {
+                "match" : {
+                  "categories" : [
+                    "fitness"
+                  ]
+                },
+                "title" : "Fitness clubs"
+              },
+              {
+                "match" : {
+                  "categories" : [
+                    "personal-care"
+                  ]
+                },
+                "title" : "Hair, nails and spa services"
+              }
+            ],
+            "id" : "2025-Q1",
+            "range" : {
+              "end" : "2025-03-31",
+              "start" : "2025-01-01"
+            },
+            "source" : "https://media.chase.com/news/chase-freedom-2025-q1-categories",
+            "status" : "confirmed",
+            "verifiedOn" : "2026-12-14"
+          },
+          {
+            "activationDeadline" : "2025-06-14",
+            "activationOpens" : "2025-03-15",
+            "categories" : [
+              {
+                "match" : {
+                  "merchants" : [
+                    "amazon",
+                    "whole-foods"
+                  ]
+                },
+                "note" : "Excludes merchants that only use Amazon Pay and international Amazon sites.",
+                "title" : "Amazon and Whole Foods Market"
+              },
+              {
+                "match" : {
+                  "categories" : [
+                    "streaming"
+                  ],
+                  "merchants" : [
+                    "apple-music",
+                    "apple-tv",
+                    "disney-plus",
+                    "espn-plus",
+                    "fubo",
+                    "max",
+                    "hulu",
+                    "netflix",
+                    "pandora",
+                    "paramount-plus",
+                    "peacock",
+                    "siriusxm",
+                    "sling-tv",
+                    "spotify",
+                    "youtube-premium",
+                    "youtube-tv",
+                    "fandango-at-home"
+                  ]
+                },
+                "note" : "Only the services Chase names.",
+                "title" : "Select streaming services"
+              }
+            ],
+            "id" : "2025-Q2",
+            "note" : "Internet, cable and phone services also earned 5% from June 1 to June 30, 2025.",
+            "range" : {
+              "end" : "2025-06-30",
+              "start" : "2025-04-01"
+            },
+            "source" : "https://media.chase.com/news/chase-freedom-2025-q2-categories",
+            "status" : "confirmed",
+            "verifiedOn" : "2026-12-14"
+          },
+          {
+            "activationDeadline" : "2025-09-14",
+            "activationOpens" : "2025-06-15",
+            "categories" : [
+              {
+                "match" : {
+                  "merchants" : [
+                    "instacart"
+                  ]
+                },
+                "note" : "Restaurant orders through Instacart are not eligible.",
+                "title" : "Instacart"
+              },
+              {
+                "match" : {
+                  "categories" : [
+                    "entertainment"
+                  ],
+                  "excludedCategories" : [
+                    "movie-theaters"
+                  ],
+                  "exclusionNote" : "Chase's live entertainment category excludes movie theaters."
+                },
+                "note" : "Excludes movie theaters, casinos and bowling.",
+                "title" : "Select live entertainment"
+              },
+              {
+                "match" : {
+                  "categories" : [
+                    "gas",
+                    "ev-charging"
+                  ]
+                },
+                "title" : "Gas stations and EV charging"
+              }
+            ],
+            "id" : "2025-Q3",
+            "range" : {
+              "end" : "2025-09-30",
+              "start" : "2025-07-01"
+            },
+            "source" : "https://media.chase.com/news/chase-freedom-2025-q3-categories",
+            "status" : "confirmed",
+            "verifiedOn" : "2026-12-14"
+          },
+          {
+            "activationDeadline" : "2025-12-14",
+            "activationOpens" : "2025-09-15",
+            "categories" : [
+              {
+                "match" : {
+                  "merchants" : [
+                    "chase-travel"
+                  ]
+                },
+                "note" : "Prepaid bookings made through Chase Travel.",
+                "title" : "Chase Travel"
+              },
+              {
+                "match" : {
+                  "categories" : [
+                    "department-stores"
+                  ],
+                  "excludedMerchantTags" : [
+                    "superstore",
+                    "warehouse-club"
+                  ],
+                  "exclusionNote" : "Chase's department store category excludes supercenters and discount stores."
+                },
+                "title" : "Department stores"
+              },
+              {
+                "match" : {
+                  "merchants" : [
+                    "old-navy"
+                  ]
+                },
+                "note" : "Other Gap Inc. brands are not included.",
+                "title" : "Old Navy"
+              }
+            ],
+            "id" : "2025-Q4",
+            "note" : "PayPal purchases also earned 5% from December 1 to December 31, 2025.",
+            "range" : {
+              "end" : "2025-12-31",
+              "start" : "2025-10-01"
+            },
+            "source" : "https://media.chase.com/news/chase-freedom-2025-q4-categories",
+            "status" : "confirmed",
+            "verifiedOn" : "2026-12-14"
+          },
+          {
+            "activationDeadline" : "2026-03-14",
+            "activationOpens" : "2025-12-15",
+            "categories" : [
+              {
+                "match" : {
+                  "categories" : [
+                    "restaurants"
+                  ]
+                },
+                "note" : "Bakeries, caterers and meal-kit services are not included. Delivery and takeout count only when they post under a restaurant code.",
+                "title" : "Dining"
+              },
+              {
+                "match" : {
+                  "merchants" : [
+                    "american-heart-association"
+                  ]
+                },
+                "note" : "National organisation only; local chapters may not qualify.",
+                "title" : "American Heart Association"
+              },
+              {
+                "match" : {
+                  "merchants" : [
+                    "norwegian-cruise-line"
+                  ]
+                },
+                "note" : "Direct bookings only.",
+                "title" : "Norwegian Cruise Line"
+              }
+            ],
+            "id" : "2026-Q1",
+            "range" : {
+              "end" : "2026-03-31",
+              "start" : "2026-01-01"
+            },
+            "source" : "https://media.chase.com/news/chase-freedom-2026-q1-categories",
+            "status" : "confirmed",
+            "verifiedOn" : "2026-12-14"
+          },
+          {
+            "activationDeadline" : "2026-06-14",
+            "activationOpens" : "2026-03-15",
+            "categories" : [
+              {
+                "match" : {
+                  "merchants" : [
+                    "amazon",
+                    "whole-foods"
+                  ]
+                },
+                "note" : "Excludes merchants that only use Amazon Pay and international Amazon sites.",
+                "title" : "Amazon and Whole Foods Market"
+              },
+              {
+                "match" : {
+                  "merchants" : [
+                    "chase-travel"
+                  ]
+                },
+                "note" : "Prepaid bookings made through Chase Travel.",
+                "title" : "Chase Travel"
+              },
+              {
+                "match" : {
+                  "merchants" : [
+                    "feeding-america"
+                  ]
+                },
+                "note" : "National organisation only.",
+                "title" : "Feeding America"
+              }
+            ],
+            "id" : "2026-Q2",
+            "range" : {
+              "end" : "2026-06-30",
+              "start" : "2026-04-01"
+            },
+            "source" : "https://media.chase.com/news/chase-freedom-2026-q2-categories",
+            "status" : "confirmed",
+            "verifiedOn" : "2026-12-14"
+          },
+          {
+            "activationDeadline" : "2026-09-14",
+            "activationOpens" : "2026-06-15",
+            "categories" : [
+              {
+                "match" : {
+                  "categories" : [
+                    "gas",
+                    "ev-charging"
+                  ]
+                },
+                "note" : "Excludes truck stops, marinas and home EV charging.",
+                "title" : "Gas stations and EV charging"
+              },
+              {
+                "match" : {
+                  "categories" : [
+                    "transit"
+                  ]
+                },
+                "note" : "Excludes taxis, limousines, rideshare and airlines.",
+                "title" : "Public transit"
+              },
+              {
+                "match" : {
+                  "categories" : [
+                    "entertainment"
+                  ],
+                  "excludedCategories" : [
+                    "movie-theaters"
+                  ],
+                  "exclusionNote" : "Chase's live entertainment category excludes movie theaters."
+                },
+                "note" : "Excludes movie theaters and casinos.",
+                "title" : "Select live entertainment"
+              },
+              {
+                "match" : {
+                  "merchants" : [
+                    "united-way"
+                  ]
+                },
+                "note" : "Some local United Ways may not qualify.",
+                "title" : "United Way"
+              }
+            ],
+            "id" : "2026-Q3",
+            "range" : {
+              "end" : "2026-09-30",
+              "start" : "2026-07-01"
+            },
+            "source" : "https://media.chase.com/news/chase-freedom-2026-q3-categories",
+            "status" : "confirmed",
+            "verifiedOn" : "2026-12-14"
+          },
+          {
+            "activationDeadline" : "2026-12-14",
+            "activationOpens" : "2026-09-15",
+            "categories" : [
+              {
+                "match" : {
+                  "categories" : [
+                    "groceries"
+                  ],
+                  "excludedMerchantTags" : [
+                    "superstore",
+                    "warehouse-club"
+                  ],
+                  "excludedMerchants" : [
+                    "walmart",
+                    "target"
+                  ],
+                  "exclusionNote" : "Chase's grocery category excludes Walmart, Target, warehouse clubs and discount stores."
+                },
+                "title" : "Grocery stores (excluding Walmart and Target)"
+              },
+              {
+                "match" : {
+                  "categories" : [
+                    "restaurants"
+                  ]
+                },
+                "note" : "Bakeries, caterers and meal-kit services are not included. Delivery and takeout count only when they post under a restaurant code.",
+                "title" : "Dining"
+              },
+              {
+                "match" : {
+                  "merchants" : [
+                    "american-red-cross"
+                  ]
+                },
+                "note" : "National organisation only; local chapters may not qualify.",
+                "title" : "American Red Cross"
+              }
+            ],
+            "id" : "2026-Q4",
+            "range" : {
+              "end" : "2026-12-31",
+              "start" : "2026-10-01"
+            },
+            "source" : "https://media.chase.com/news/chase-freedom-2026-q4-categories",
+            "status" : "confirmed",
+            "verifiedOn" : "2026-12-14"
+          },
+          {
+            "activationDeadline" : "2027-03-14",
+            "activationOpens" : "2026-12-15",
+            "categories" : [
+              {
+                "match" : {
+                  "categories" : [
+                    "groceries"
+                  ],
+                  "excludedMerchantTags" : [
+                    "superstore",
+                    "warehouse-club"
+                  ],
+                  "excludedMerchants" : [
+                    "walmart",
+                    "target"
+                  ],
+                  "exclusionNote" : "Chase's grocery category excludes Walmart, Target, warehouse clubs and discount stores."
+                },
+                "title" : "Grocery stores (excluding Walmart and Target)"
+              },
+              {
+                "match" : {
+                  "categories" : [
+                    "streaming"
+                  ],
+                  "merchants" : [
+                    "apple-music",
+                    "apple-tv",
+                    "disney-plus",
+                    "espn-plus",
+                    "fubo",
+                    "max",
+                    "hulu",
+                    "netflix",
+                    "pandora",
+                    "paramount-plus",
+                    "peacock",
+                    "siriusxm",
+                    "sling-tv",
+                    "spotify",
+                    "youtube-premium",
+                    "youtube-tv",
+                    "fandango-at-home"
+                  ]
+                },
+                "note" : "Only the services Chase names.",
+                "title" : "Top streaming services"
+              }
+            ],
+            "id" : "2027-Q1",
+            "note" : "Chase has not yet published the activation deadline; March 14, 2027 follows its usual pattern.",
+            "range" : {
+              "end" : "2027-03-31",
+              "start" : "2027-01-01"
+            },
+            "source" : "https://www.chase.com/personal/credit-cards/freedom/flex-learnmore",
+            "status" : "confirmed",
+            "verifiedOn" : "2026-12-14"
+          }
+        ],
+        "rate" : 5,
+        "stackGroup" : "rotating",
+        "title" : "5% quarterly categories"
+      },
+      "rules" : [
+        {
+          "id" : "flex-chase-travel",
+          "match" : {
+            "merchants" : [
+              "chase-travel"
+            ]
+          },
+          "note" : "Prepaid travel booked on chasetravel.com or by phone.",
+          "rate" : 5,
+          "stackGroup" : "standing",
+          "title" : "Travel booked through Chase Travel"
+        },
+        {
+          "id" : "flex-dining",
+          "match" : {
+            "categories" : [
+              "restaurants"
+            ]
+          },
+          "note" : "Bakeries, caterers and meal-kit services are not included. Delivery and takeout count only when they post under a restaurant code.",
+          "rate" : 3,
+          "stackGroup" : "standing",
+          "title" : "Dining"
+        },
+        {
+          "id" : "flex-drugstores",
+          "match" : {
+            "categories" : [
+              "drugstores"
+            ]
+          },
+          "note" : "Pharmacies inside warehouse clubs, discount stores or grocery stores are not included.",
+          "rate" : 3,
+          "stackGroup" : "standing",
+          "title" : "Drugstores"
+        },
+        {
+          "end" : "2027-09-30",
+          "id" : "flex-lyft",
+          "isPromotion" : true,
+          "match" : {
+            "merchants" : [
+              "lyft"
+            ]
+          },
+          "note" : "Lyft app rides, bikes and scooters through September 30, 2027.",
+          "rate" : 2,
+          "stackGroup" : "standing",
+          "title" : "Lyft rides"
+        }
+      ],
+      "status" : "current",
+      "statusNote" : "The current rotating-category product. Its standing 3% and 5% rates add to the quarterly 5%: dining in a dining quarter earns 7%."
+    },
+    {
+      "annualFee" : 0,
+      "art" : {
+        "endHex" : "#061F38",
+        "startHex" : "#0F4C81"
+      },
+      "baseRate" : 1.5,
+      "id" : "chase-freedom-unlimited",
+      "issuer" : {
+        "id" : "chase",
+        "name" : "Chase"
+      },
+      "name" : "Chase Freedom Unlimited",
+      "network" : "visa",
+      "provenance" : {
+        "isUserEntered" : false,
+        "lastVerified" : "2026-12-14",
+        "sources" : [
+          {
+            "title" : "Chase Freedom Unlimited product page",
+            "url" : "https://creditcards.chase.com/cash-back-credit-cards/freedom/unlimited"
+          },
+          {
+            "title" : "Chase Freedom Unlimited rewards program agreement",
+            "url" : "https://asset.chase.com/content/dam/card/rulesregulations/en/RPA0509_Web.pdf"
+          },
+          {
+            "title" : "Chase rewards category FAQ",
+            "url" : "https://www.chase.com/personal/credit-cards/rewards-category-faq"
+          }
+        ]
+      },
+      "redemptionNote" : "Earned as Chase Ultimate Rewards points: 100 points for each $1 of cash back.",
+      "rules" : [
+        {
+          "id" : "cfu-chase-travel",
+          "match" : {
+            "merchants" : [
+              "chase-travel"
+            ]
+          },
+          "note" : "Prepaid travel booked on chasetravel.com or by phone.",
+          "rate" : 5,
+          "title" : "Travel booked through Chase Travel"
+        },
+        {
+          "id" : "cfu-dining",
+          "match" : {
+            "categories" : [
+              "restaurants"
+            ]
+          },
+          "note" : "Bakeries, caterers and meal-kit services are not included. Delivery and takeout count only when they post under a restaurant code.",
+          "rate" : 3,
+          "title" : "Dining"
+        },
+        {
+          "id" : "cfu-drugstores",
+          "match" : {
+            "categories" : [
+              "drugstores"
+            ]
+          },
+          "note" : "Pharmacies inside warehouse clubs, discount stores or grocery stores are not included.",
+          "rate" : 3,
+          "title" : "Drugstores"
+        },
+        {
+          "end" : "2027-09-30",
+          "id" : "cfu-lyft",
+          "isPromotion" : true,
+          "match" : {
+            "merchants" : [
+              "lyft"
+            ]
+          },
+          "note" : "Lyft app rides, bikes and scooters through September 30, 2027.",
+          "rate" : 2,
+          "title" : "Lyft rides"
+        }
+      ],
+      "status" : "current",
+      "statusNote" : "Accounts opened before the September 2020 refresh earn the same rates as new ones."
+    },
+    {
+      "annualFee" : 0,
+      "art" : {
+        "endHex" : "#B34700",
+        "startHex" : "#F58A1F"
+      },
+      "baseRate" : 1,
+      "id" : "discover-it-cash-back",
+      "issuer" : {
+        "id" : "discover",
+        "name" : "Discover"
+      },
+      "multipliers" : [
+        {
+          "factor" : 2,
+          "id" : "cashback-match",
+          "monthsFromOpening" : 12,
+          "note" : "Includes Cashback Match, which doubles everything earned in the first year. The match is paid after the first year and only if the account is still open.",
+          "title" : "Cashback Match"
+        }
+      ],
+      "name" : "Discover it Cash Back",
+      "network" : "discover",
+      "notes" : [
+        "Not accepted at Costco warehouses or on Costco.com.",
+        "Set the card's opening date to include first-year Cashback Match in the calculation."
+      ],
+      "provenance" : {
+        "isUserEntered" : false,
+        "lastVerified" : "2026-12-14",
+        "sources" : [
+          {
+            "title" : "Discover it Cash Back product page",
+            "url" : "https://www.discover.com/credit-cards/cash-back/it-card.html"
+          },
+          {
+            "title" : "Discover 5% cashback calendar",
+            "url" : "https://www.discover.com/credit-cards/cash-back/cashback-calendar.html"
+          },
+          {
+            "title" : "Doctor of Credit: Discover Q4 2026 categories",
+            "url" : "https://www.doctorofcredit.com/discover-q4-2026-5-categories-utilities-restaurants-entertainment/"
+          },
+          {
+            "title" : "The Points Guy: Discover quarterly categories",
+            "url" : "https://thepointsguy.com/credit-cards/activate-discover-cash-back-quarterly-categories"
+          }
+        ]
+      },
+      "redemptionNote" : "Cash back does not expire while the account is open.",
+      "rotating" : {
+        "activationRequired" : true,
+        "activationRetroactive" : false,
+        "capAmount" : 1500,
+        "capGroupID" : "rotating",
+        "capPeriod" : "quarter",
+        "note" : "5% on up to $1,500 in combined purchases in the quarter's categories, then 1%. Activation is required each quarter and only covers purchases made after you activate.",
+        "periods" : [
+          {
+            "activationOpens" : "2024-12-01",
+            "categories" : [
+              {
+                "match" : {
+                  "categories" : [
+                    "restaurants"
+                  ]
+                },
+                "note" : "Full-service restaurants, cafes, cafeterias and fast food. Bakeries and restaurants inside hotels or retail stores may not qualify.",
+                "title" : "Restaurants"
+              },
+              {
+                "match" : {
+                  "categories" : [
+                    "home-improvement"
+                  ]
+                },
+                "note" : "Home furnishing, appliance and flooring stores were not included this quarter.",
+                "title" : "Home improvement stores"
+              },
+              {
+                "match" : {
+                  "categories" : [
+                    "streaming"
+                  ],
+                  "merchants" : [
+                    "amazon-prime-video",
+                    "apple-music",
+                    "apple-tv",
+                    "audible",
+                    "fubo",
+                    "max",
+                    "netflix",
+                    "pandora",
+                    "paramount-plus",
+                    "peacock",
+                    "siriusxm",
+                    "sling-tv",
+                    "spotify",
+                    "starz",
+                    "youtube-premium",
+                    "youtube-tv",
+                    "fandango-at-home"
+                  ]
+                },
+                "note" : "Only the services Discover names. Hulu and Disney+ are not on the list.",
+                "title" : "Select streaming services"
+              }
+            ],
+            "id" : "2025-Q1",
+            "note" : "Discover's own calendar page was not loading on December 14, 2026. These categories are Discover's published terms as quoted by independent trackers that agree with each other.",
+            "range" : {
+              "end" : "2025-03-31",
+              "start" : "2025-01-01"
+            },
+            "source" : "https://www.doctorofcredit.com/discover-q1-2025-5-categories-restaurants-home-improvement-stores-and-select-streaming-services/",
+            "status" : "confirmed",
+            "verifiedOn" : "2026-12-14"
+          },
+          {
+            "activationOpens" : "2025-02-28",
+            "categories" : [
+              {
+                "match" : {
+                  "categories" : [
+                    "groceries"
+                  ],
+                  "excludedMerchantTags" : [
+                    "superstore"
+                  ],
+                  "excludedMerchants" : [
+                    "walmart",
+                    "target"
+                  ],
+                  "exclusionNote" : "Discover: all purchases made from Walmart or Target are not eligible for the grocery category."
+                },
+                "title" : "Grocery stores"
+              },
+              {
+                "match" : {
+                  "categories" : [
+                    "wholesale-clubs"
+                  ]
+                },
+                "note" : "Only clubs that accept Discover; Costco does not.",
+                "title" : "Wholesale clubs"
+              }
+            ],
+            "id" : "2025-Q2",
+            "note" : "Discover's own calendar page was not loading on December 14, 2026. These categories are Discover's published terms as quoted by independent trackers that agree with each other.",
+            "range" : {
+              "end" : "2025-06-30",
+              "start" : "2025-04-01"
+            },
+            "source" : "https://www.doctorofcredit.com/discover-q2-2025-5-categories-grocery-stores-and-wholesale-clubs/",
+            "status" : "confirmed",
+            "verifiedOn" : "2026-12-14"
+          },
+          {
+            "activationOpens" : "2025-06-01",
+            "categories" : [
+              {
+                "match" : {
+                  "categories" : [
+                    "gas",
+                    "ev-charging"
+                  ]
+                },
+                "note" : "Stations run by supermarkets, supercenters or wholesale clubs may not qualify.",
+                "title" : "Gas stations and EV charging"
+              },
+              {
+                "match" : {
+                  "categories" : [
+                    "transit"
+                  ]
+                },
+                "note" : "Excludes taxis, rideshare and long-range rail.",
+                "title" : "Public transit"
+              },
+              {
+                "match" : {
+                  "categories" : [
+                    "utilities",
+                    "phone-internet-cable"
+                  ]
+                },
+                "note" : "Residential electricity, gas and water, plus internet, cable, satellite TV and phone service paid by phone or online. Telecom bought at retail stores is not included.",
+                "title" : "Utilities"
+              }
+            ],
+            "id" : "2025-Q3",
+            "note" : "Discover's own calendar page was not loading on December 14, 2026. These categories are Discover's published terms as quoted by independent trackers that agree with each other.",
+            "range" : {
+              "end" : "2025-09-30",
+              "start" : "2025-07-01"
+            },
+            "source" : "https://www.doctorofcredit.com/discover-5-categories-for-q3-2025-gas-ev-public-transit-utilities/",
+            "status" : "confirmed",
+            "verifiedOn" : "2026-12-14"
+          },
+          {
+            "activationOpens" : "2025-09-01",
+            "categories" : [
+              {
+                "match" : {
+                  "merchants" : [
+                    "amazon"
+                  ]
+                },
+                "note" : "Whole Foods Market is not included.",
+                "title" : "Amazon.com"
+              },
+              {
+                "match" : {
+                  "categories" : [
+                    "drugstores"
+                  ]
+                },
+                "note" : "Pharmacies inside other retail stores may not qualify.",
+                "title" : "Drug stores"
+              }
+            ],
+            "id" : "2025-Q4",
+            "note" : "Discover's own calendar page was not loading on December 14, 2026. These categories are Discover's published terms as quoted by independent trackers that agree with each other.",
+            "range" : {
+              "end" : "2025-12-31",
+              "start" : "2025-10-01"
+            },
+            "source" : "https://www.doctorofcredit.com/discover-q4-2025-categories-5-amazon-drugstores/",
+            "status" : "confirmed",
+            "verifiedOn" : "2026-12-14"
+          },
+          {
+            "activationOpens" : "2025-11-30",
+            "categories" : [
+              {
+                "match" : {
+                  "categories" : [
+                    "groceries"
+                  ],
+                  "excludedMerchantTags" : [
+                    "superstore"
+                  ],
+                  "excludedMerchants" : [
+                    "walmart",
+                    "target"
+                  ],
+                  "exclusionNote" : "Discover: all purchases made from Walmart or Target are not eligible for the grocery category."
+                },
+                "title" : "Grocery stores"
+              },
+              {
+                "match" : {
+                  "categories" : [
+                    "wholesale-clubs"
+                  ]
+                },
+                "note" : "Only clubs that accept Discover; Costco does not.",
+                "title" : "Wholesale clubs"
+              },
+              {
+                "match" : {
+                  "categories" : [
+                    "streaming"
+                  ],
+                  "merchants" : [
+                    "amazon-prime-video",
+                    "apple-music",
+                    "apple-tv",
+                    "audible",
+                    "fandango-at-home",
+                    "max",
+                    "netflix",
+                    "pandora",
+                    "paramount-plus",
+                    "peacock",
+                    "siriusxm",
+                    "sling-tv",
+                    "spotify",
+                    "starz",
+                    "youtube-premium",
+                    "youtube-tv"
+                  ]
+                },
+                "note" : "Only the services Discover names. Hulu and Disney+ are not on the list.",
+                "title" : "Select streaming services"
+              }
+            ],
+            "id" : "2026-Q1",
+            "note" : "Discover's own calendar page was not loading on December 14, 2026. These categories are Discover's published terms as quoted by independent trackers that agree with each other.",
+            "range" : {
+              "end" : "2026-03-31",
+              "start" : "2026-01-01"
+            },
+            "source" : "https://www.doctorofcredit.com/discover-q1-2026-5-categories-grocery-wholesale-streaming/",
+            "status" : "confirmed",
+            "verifiedOn" : "2026-12-14"
+          },
+          {
+            "activationOpens" : "2026-02-28",
+            "categories" : [
+              {
+                "match" : {
+                  "categories" : [
+                    "restaurants"
+                  ]
+                },
+                "note" : "Full-service restaurants, cafes, cafeterias and fast food. Bakeries and restaurants inside hotels or retail stores may not qualify.",
+                "title" : "Restaurants"
+              },
+              {
+                "match" : {
+                  "categories" : [
+                    "home-improvement"
+                  ]
+                },
+                "note" : "Includes home furnishing, appliance and flooring stores this quarter.",
+                "title" : "Home improvement stores"
+              }
+            ],
+            "id" : "2026-Q2",
+            "note" : "Discover's own calendar page was not loading on December 14, 2026. These categories are Discover's published terms as quoted by independent trackers that agree with each other.",
+            "range" : {
+              "end" : "2026-06-30",
+              "start" : "2026-04-01"
+            },
+            "source" : "https://www.doctorofcredit.com/discover-q2-2026-5-categories-restaurants-home-improvement-stores/",
+            "status" : "confirmed",
+            "verifiedOn" : "2026-12-14"
+          },
+          {
+            "activationOpens" : "2026-05-31",
+            "categories" : [
+              {
+                "match" : {
+                  "categories" : [
+                    "gas",
+                    "ev-charging"
+                  ]
+                },
+                "note" : "Stations run by supermarkets, supercenters or wholesale clubs may not qualify.",
+                "title" : "Gas stations and EV charging"
+              },
+              {
+                "match" : {
+                  "categories" : [
+                    "airfare",
+                    "transit"
+                  ]
+                },
+                "note" : "Airlines, commuter transit and long-range rail. Excludes car rental, cruises, taxis, rideshare, parking and tolls.",
+                "title" : "Transportation"
+              },
+              {
+                "match" : {
+                  "categories" : [
+                    "drugstores"
+                  ]
+                },
+                "note" : "Pharmacies inside other retail stores may not qualify.",
+                "title" : "Drug stores"
+              }
+            ],
+            "id" : "2026-Q3",
+            "note" : "Discover's own calendar page was not loading on December 14, 2026. These categories are Discover's published terms as quoted by independent trackers that agree with each other.",
+            "range" : {
+              "end" : "2026-09-30",
+              "start" : "2026-07-01"
+            },
+            "source" : "https://www.doctorofcredit.com/q3-2026-5-quarterly-categories-activate-offers-suggestions-freedom-flex-discover-dividend-cash-more/",
+            "status" : "confirmed",
+            "verifiedOn" : "2026-12-14"
+          },
+          {
+            "activationOpens" : "2026-09-01",
+            "categories" : [
+              {
+                "match" : {
+                  "categories" : [
+                    "restaurants"
+                  ]
+                },
+                "note" : "Full-service restaurants, cafes, cafeterias and fast food. Bakeries and restaurants inside hotels or retail stores may not qualify.",
+                "title" : "Restaurants"
+              },
+              {
+                "match" : {
+                  "categories" : [
+                    "entertainment"
+                  ]
+                },
+                "note" : "Movie theaters, live events, amusement parks, zoos and attractions. Excludes golf courses, streaming subscriptions and tickets bought from third-party sites.",
+                "title" : "Entertainment"
+              },
+              {
+                "match" : {
+                  "categories" : [
+                    "utilities",
+                    "phone-internet-cable"
+                  ]
+                },
+                "note" : "Residential electricity, gas and water, plus internet, cable, satellite TV and phone service paid by phone or online. Telecom bought at retail stores is not included.",
+                "title" : "Utilities"
+              }
+            ],
+            "id" : "2026-Q4",
+            "note" : "Discover's own calendar page was not loading on December 14, 2026. These categories are Discover's published terms as quoted by independent trackers that agree with each other.",
+            "range" : {
+              "end" : "2026-12-31",
+              "start" : "2026-10-01"
+            },
+            "source" : "https://www.doctorofcredit.com/discover-q4-2026-5-categories-utilities-restaurants-entertainment/",
+            "status" : "confirmed",
+            "verifiedOn" : "2026-12-14"
+          },
+          {
+            "activationOpens" : "2026-12-01",
+            "categories" : [
+              {
+                "match" : {
+                  "categories" : [
+                    "groceries"
+                  ],
+                  "excludedMerchantTags" : [
+                    "superstore"
+                  ],
+                  "excludedMerchants" : [
+                    "walmart",
+                    "target"
+                  ],
+                  "exclusionNote" : "Discover: all purchases made from Walmart or Target are not eligible for the grocery category."
+                },
+                "title" : "Grocery stores"
+              },
+              {
+                "match" : {
+                  "categories" : [
+                    "home-improvement"
+                  ]
+                },
+                "note" : "Includes home furnishing, appliance and flooring stores.",
+                "title" : "Home improvement stores"
+              },
+              {
+                "match" : {
+                  "categories" : [
+                    "department-stores"
+                  ],
+                  "excludedMerchantTags" : [
+                    "superstore",
+                    "warehouse-club"
+                  ],
+                  "excludedMerchants" : [
+                    "walmart",
+                    "target"
+                  ],
+                  "exclusionNote" : "Discover's department store category excludes Walmart, Target, superstores, wholesale clubs and discount stores."
+                },
+                "title" : "Department stores"
+              }
+            ],
+            "id" : "2027-Q1",
+            "note" : "Announced December 1, 2026 and reported consistently by trackers, but not yet checked against Discover's own page. Sources disagree on whether activation opened December 1, 2026 or opens January 1, 2027.",
+            "range" : {
+              "end" : "2027-03-31",
+              "start" : "2027-01-01"
+            },
+            "source" : "https://www.doctorofcredit.com/discover-q1-2027-5-categories-grocery-stores-home-improvement-department-stores/",
+            "status" : "announced",
+            "verifiedOn" : "2026-12-14"
+          }
+        ],
+        "rate" : 5,
+        "title" : "5% quarterly categories"
+      },
+      "rules" : [
+
+      ],
+      "status" : "current",
+      "statusNote" : "Discover became part of Capital One in May 2025; existing accounts began moving to Capital One servicing in July 2026 with the 5% calendar unchanged."
+    },
+    {
+      "annualFee" : 0,
+      "art" : {
+        "endHex" : "#14171D",
+        "startHex" : "#3B4252"
+      },
+      "baseRate" : 1,
+      "id" : "costco-anywhere-visa",
+      "issuer" : {
+        "id" : "citi",
+        "name" : "Citi"
+      },
+      "name" : "Costco Anywhere Visa",
+      "network" : "visa",
+      "notes" : [
+        "Costco warehouses take only Visa in store, which makes this card and the legacy Chase Freedom Visa usable there."
+      ],
+      "provenance" : {
+        "isUserEntered" : false,
+        "lastVerified" : "2026-12-14",
+        "sources" : [
+          {
+            "title" : "Citi: Costco Anywhere Visa product page and terms",
+            "url" : "https://www.citi.com/credit-cards/costco-anywhere-visa-card"
+          },
+          {
+            "title" : "Citi: gas merchant exclusion list",
+            "url" : "https://www.citi.com/Costco_Exclusions"
+          },
+          {
+            "title" : "Costco: credit card page",
+            "url" : "https://www.costco.com/credit-card.html"
+          }
+        ]
+      },
+      "redemptionNote" : "Paid once a year as a reward certificate after the February statement closes, redeemable in person at US Costco warehouses until December 31 of that year. It is forfeited if the card account or Costco membership is closed first.",
+      "rules" : [
+        {
+          "cap" : {
+            "amount" : 7000,
+            "basis" : "spend",
+            "groupID" : "gas-ev",
+            "period" : "calendar-year",
+            "periodNote" : "Citi's terms say the gas and EV allowance is $7,000 “per year” without defining the year. It is reset here on January 1; Citi's reward year runs from the January to the December billing statement, so the real reset can differ by a few weeks."
+          },
+          "id" : "costco-gas",
+          "match" : {
+            "merchants" : [
+              "costco-gas"
+            ]
+          },
+          "note" : "Shares the $7,000 yearly allowance with other gas and EV charging, then 1%.",
+          "rate" : 5,
+          "title" : "Gas at Costco"
+        },
+        {
+          "cap" : {
+            "amount" : 7000,
+            "basis" : "spend",
+            "groupID" : "gas-ev",
+            "period" : "calendar-year",
+            "periodNote" : "Citi's terms say the gas and EV allowance is $7,000 “per year” without defining the year. It is reset here on January 1; Citi's reward year runs from the January to the December billing statement, so the real reset can differ by a few weeks."
+          },
+          "id" : "costco-other-gas",
+          "match" : {
+            "categories" : [
+              "gas",
+              "ev-charging"
+            ],
+            "excludedMerchantTags" : [
+              "warehouse-club-fuel",
+              "supermarket-fuel",
+              "superstore-fuel"
+            ],
+            "exclusionNote" : "Citi pays 1% on gas and EV charging at superstores, supermarkets and warehouse clubs other than Costco, and names Kroger, Safeway, Walmart, Sam's Club, BJ's and Target among them."
+          },
+          "note" : "Stations that post as convenience stores instead of service stations earn 1%.",
+          "rate" : 4,
+          "title" : "Other gas and EV charging"
+        },
+        {
+          "id" : "costco-restaurants",
+          "match" : {
+            "categories" : [
+              "restaurants"
+            ]
+          },
+          "note" : "Includes cafes, bars and fast food. Bakeries and restaurants inside department stores, grocery stores or warehouse clubs earn 1%.",
+          "rate" : 3,
+          "title" : "Restaurants"
+        },
+        {
+          "id" : "costco-travel",
+          "match" : {
+            "categories" : [
+              "travel"
+            ],
+            "merchants" : [
+              "costco-travel"
+            ]
+          },
+          "note" : "Airfare, hotels, car rental, travel agencies, cruise lines and Costco Travel. Timeshares, campgrounds, bed and breakfasts, and train and commuter travel earn 1%.",
+          "rate" : 3,
+          "title" : "Eligible travel"
+        },
+        {
+          "id" : "costco-warehouse",
+          "match" : {
+            "excludedCategories" : [
+              "gas",
+              "ev-charging"
+            ],
+            "exclusionNote" : "The 2% Costco rate covers purchases other than gas; Costco gas beyond the yearly allowance earns 1%.",
+            "merchants" : [
+              "costco"
+            ]
+          },
+          "note" : "All other purchases from Costco and Costco.com.",
+          "rate" : 2,
+          "title" : "Costco and Costco.com"
+        }
+      ],
+      "status" : "current",
+      "statusNote" : "Requires a Costco membership."
+    },
+    {
+      "annualFee" : 0,
+      "art" : {
+        "endHex" : "#7A0C12",
+        "startHex" : "#D71E28"
+      },
+      "baseRate" : 1.5,
+      "id" : "wells-fargo-cash-wise",
+      "issuer" : {
+        "id" : "wells-fargo",
+        "name" : "Wells Fargo"
+      },
+      "name" : "Wells Fargo Cash Wise Visa",
+      "network" : "visa",
+      "notes" : [
+        "New accounts earned 1.8% on Apple Pay and Google Pay purchases for their first 12 months. Every account was opened before July 2021, so that bonus has ended for all cardholders and is not counted.",
+        "No annual fee. Charges a foreign transaction fee, so it is a poor choice abroad.",
+        "Visa: accepted in Costco warehouses."
+      ],
+      "provenance" : {
+        "isUserEntered" : false,
+        "lastVerified" : "2026-12-14",
+        "sources" : [
+          {
+            "title" : "US Credit Card Guide: Wells Fargo Cash Wise (discontinued July 1, 2021)",
+            "url" : "https://www.uscreditcardguide.com/wells-fargo-cash-wise-credit-card/"
+          },
+          {
+            "title" : "NerdWallet: Wells Fargo Cash Wise review, no longer available",
+            "url" : "https://www.nerdwallet.com/reviews/credit-cards/wells-fargo-cash-wise"
+          },
+          {
+            "title" : "MyBankTracker: Wells Fargo Cash Wise Visa review",
+            "url" : "https://www.mybanktracker.com/credit-cards/expert-reviews/wells-fargo-cash-wise-visa-card-review-304104"
+          }
+        ]
+      },
+      "redemptionNote" : "Earned as Wells Fargo cash rewards.",
+      "rules" : [
+
+      ],
+      "status" : "legacy",
+      "statusNote" : "Closed to new applicants since July 1, 2021, when Wells Fargo replaced it with the Active Cash card (2% on everything). Existing cards keep earning 1.5% on every purchase, with no categories, caps or activation."
+    },
+    {
+      "annualFee" : 0,
+      "art" : {
+        "endHex" : "#6B7079",
+        "label" : "Apple",
+        "startHex" : "#C9CDD3"
+      },
+      "baseRate" : 1,
+      "id" : "apple-card",
+      "issuer" : {
+        "id" : "goldman-sachs",
+        "name" : "Goldman Sachs"
+      },
+      "name" : "Apple Card",
+      "network" : "mastercard",
+      "notes" : [
+        "Most rates depend on how you pay: 2% with Apple Pay, 1% with the titanium card or the card number (for example where Apple Pay is not accepted). Choose Apple Pay under More options when you will pay that way. The app does not know which stores accept Apple Pay.",
+        "3% at Booking.com applies only to stays and rentals booked through Apple's own link (booking.com/apple-card) and paid in advance, so it is not counted here; such bookings earn 2% with Apple Pay.",
+        "Mastercard: not accepted in Costco warehouses. No annual fee and no foreign transaction fee."
+      ],
+      "provenance" : {
+        "isUserEntered" : false,
+        "lastVerified" : "2026-12-14",
+        "sources" : [
+          {
+            "title" : "Apple Support: 3% Daily Cash with Apple Card and Apple Pay",
+            "url" : "https://support.apple.com/en-us/120400"
+          },
+          {
+            "title" : "Apple Card: unlimited Daily Cash",
+            "url" : "https://learn.applecard.apple/unlimited-daily-cash"
+          },
+          {
+            "title" : "Goldman Sachs: agreement to transition Apple Card to Chase (January 7, 2026)",
+            "url" : "https://www.goldmansachs.com/pressroom/press-releases/2026/goldman-sachs-announces-agreement-to-transition-apple-card-program-to-chase"
+          }
+        ]
+      },
+      "redemptionNote" : "Daily Cash, paid every day into Apple Cash or an Apple Savings account, or as a statement credit.",
+      "rules" : [
+        {
+          "id" : "apple-card-apple",
+          "match" : {
+            "merchants" : [
+              "apple-store",
+              "apple-services",
+              "apple-music",
+              "apple-tv"
+            ],
+            "paymentMethods" : [
+              "digital-wallet"
+            ]
+          },
+          "note" : "Apple Store, apple.com, the App Store and Apple services. App Store and subscription charges billed to Apple Card count; the titanium card and the card number earn 1%.",
+          "rate" : 3,
+          "title" : "Apple"
+        },
+        {
+          "id" : "apple-card-partners",
+          "match" : {
+            "merchants" : [
+              "ace-hardware",
+              "chargepoint",
+              "duane-reade",
+              "exxon",
+              "mobil",
+              "hertz",
+              "nike",
+              "uber",
+              "uber-eats",
+              "walgreens"
+            ],
+            "paymentMethods" : [
+              "digital-wallet"
+            ]
+          },
+          "note" : "Ace Hardware, ChargePoint, Duane Reade, Exxon and Mobil, Hertz (hertz.com or the Hertz app, US corporate locations), Nike, Uber, Uber Eats and Walgreens, paid with Apple Pay. Each has exclusions, such as gift cards and third-party sellers inside the store.",
+          "rate" : 3,
+          "title" : "Apple Card partners"
+        },
+        {
+          "id" : "apple-card-apple-pay",
+          "match" : {
+            "paymentMethods" : [
+              "digital-wallet"
+            ]
+          },
+          "note" : "Any purchase paid with Apple Card through Apple Pay.",
+          "rate" : 2,
+          "title" : "Apple Pay"
+        }
+      ],
+      "status" : "current",
+      "statusNote" : "Issued by Goldman Sachs. In January 2026 Apple named JPMorgan Chase as the next issuer; the move is expected to take about two years, and cards, rates and Mastercard stay the same."
+    }
+  ],
+  "issuerRules" : [
+    {
+      "excludeFrom" : [
+        "groceries"
+      ],
+      "id" : "chase-grocery-superstores",
+      "issuerID" : "chase",
+      "merchantTags" : [
+        "superstore",
+        "warehouse-club"
+      ],
+      "note" : "Chase does not count Walmart, Target, warehouse clubs or discount stores as grocery stores, whatever you buy there.",
+      "source" : "https://www.chase.com/personal/credit-cards/rewards-category-faq",
+      "verification" : "issuer-terms"
+    },
+    {
+      "excludeFrom" : [
+        "groceries",
+        "department-stores"
+      ],
+      "id" : "discover-grocery-superstores",
+      "issuerID" : "discover",
+      "merchantTags" : [
+        "superstore"
+      ],
+      "note" : "Discover does not count any purchase from Walmart or Target toward its grocery or department store categories.",
+      "source" : "https://www.discover.com/credit-cards/cash-back/cashback-calendar.html",
+      "verification" : "issuer-terms"
+    },
+    {
+      "doubtFor" : [
+        "gas",
+        "ev-charging"
+      ],
+      "id" : "discover-store-fuel",
+      "issuerID" : "discover",
+      "merchantTags" : [
+        "warehouse-club-fuel",
+        "supermarket-fuel",
+        "superstore-fuel"
+      ],
+      "note" : "Discover says gas and EV charging at stations run by supermarkets, supercenters or wholesale clubs may not be eligible.",
+      "source" : "https://www.discover.com/credit-cards/cash-back/cashback-calendar.html",
+      "verification" : "issuer-terms"
+    },
+    {
+      "doubtFor" : [
+        "gas"
+      ],
+      "id" : "chase-club-fuel",
+      "issuerID" : "chase",
+      "merchantTags" : [
+        "warehouse-club-fuel"
+      ],
+      "note" : "Chase publishes no rule for fuel at warehouse clubs, and cardholder reports conflict on whether those pumps earn gas-station bonuses.",
+      "source" : "https://www.chase.com/personal/credit-cards/rewards-category-faq",
+      "verification" : "reported"
+    },
+    {
+      "doubtFor" : [
+        "restaurants"
+      ],
+      "id" : "delivery-apps-dining",
+      "note" : "Delivery apps earn restaurant bonuses only when the order posts under a restaurant merchant code, which varies by app and by order.",
+      "source" : "https://www.chase.com/personal/credit-cards/rewards-category-faq",
+      "verification" : "reported",
+      "whenCategory" : "food-delivery"
+    },
+    {
+      "confirmFor" : [
+        "groceries"
+      ],
+      "id" : "discover-grocery-delivery",
+      "issuerID" : "discover",
+      "note" : "Discover's grocery category includes grocery delivery services.",
+      "source" : "https://www.discover.com/credit-cards/cash-back/cashback-calendar.html",
+      "verification" : "issuer-terms",
+      "whenCategory" : "grocery-delivery"
+    },
+    {
+      "doubtFor" : [
+        "groceries"
+      ],
+      "id" : "grocery-delivery",
+      "note" : "Grocery delivery services earn grocery bonuses only when they post under a grocery merchant code.",
+      "source" : "https://www.chase.com/personal/credit-cards/rewards-category-faq",
+      "verification" : "reported",
+      "whenCategory" : "grocery-delivery"
+    },
+    {
+      "doubtFor" : [
+        "streaming"
+      ],
+      "id" : "chase-streaming-named",
+      "issuerID" : "chase",
+      "note" : "Chase's streaming category covers only the services it names; this one is not on the list the app knows, so it may earn 1%.",
+      "source" : "https://www.chase.com/personal/credit-cards/rewards-category-faq",
+      "verification" : "issuer-terms",
+      "whenCategory" : "streaming"
+    },
+    {
+      "doubtFor" : [
+        "streaming"
+      ],
+      "id" : "discover-streaming-named",
+      "issuerID" : "discover",
+      "note" : "Discover's streaming category covers only the services it names; this one is not on the list the app knows, so it may earn 1%.",
+      "source" : "https://www.discover.com/credit-cards/cash-back/cashback-calendar.html",
+      "verification" : "issuer-terms",
+      "whenCategory" : "streaming"
+    }
+  ],
+  "merchants" : [
+    {
+      "aliases" : [
+        "shell oil",
+        "shell gas"
+      ],
+      "category" : "gas",
+      "id" : "shell",
+      "mcc" : "5541",
+      "name" : "Shell"
+    },
+    {
+      "category" : "gas",
+      "id" : "chevron",
+      "mcc" : "5541",
+      "name" : "Chevron"
+    },
+    {
+      "aliases" : [
+        "exxonmobil",
+        "exxon mobil"
+      ],
+      "category" : "gas",
+      "id" : "exxon",
+      "mcc" : "5541",
+      "name" : "Exxon"
+    },
+    {
+      "category" : "gas",
+      "id" : "mobil",
+      "mcc" : "5541",
+      "name" : "Mobil"
+    },
+    {
+      "aliases" : [
+        "british petroleum",
+        "amoco"
+      ],
+      "category" : "gas",
+      "id" : "bp",
+      "mcc" : "5541",
+      "name" : "BP"
+    },
+    {
+      "aliases" : [
+        "arco ampm"
+      ],
+      "category" : "gas",
+      "id" : "arco",
+      "mcc" : "5541",
+      "name" : "ARCO"
+    },
+    {
+      "aliases" : [
+        "76 gas",
+        "76 station"
+      ],
+      "category" : "gas",
+      "id" : "76",
+      "mcc" : "5541",
+      "name" : "76"
+    },
+    {
+      "category" : "gas",
+      "id" : "texaco",
+      "mcc" : "5541",
+      "name" : "Texaco"
+    },
+    {
+      "category" : "gas",
+      "id" : "sunoco",
+      "mcc" : "5541",
+      "name" : "Sunoco"
+    },
+    {
+      "aliases" : [
+        "marathon gas",
+        "marathon petroleum"
+      ],
+      "category" : "gas",
+      "id" : "marathon",
+      "mcc" : "5541",
+      "name" : "Marathon"
+    },
+    {
+      "category" : "gas",
+      "id" : "valero",
+      "mcc" : "5541",
+      "name" : "Valero"
+    },
+    {
+      "aliases" : [
+        "phillips66"
+      ],
+      "category" : "gas",
+      "id" : "phillips-66",
+      "mcc" : "5541",
+      "name" : "Phillips 66"
+    },
+    {
+      "category" : "gas",
+      "id" : "conoco",
+      "mcc" : "5541",
+      "name" : "Conoco"
+    },
+    {
+      "category" : "gas",
+      "id" : "citgo",
+      "mcc" : "5541",
+      "name" : "Citgo"
+    },
+    {
+      "category" : "gas",
+      "id" : "sinclair",
+      "mcc" : "5541",
+      "name" : "Sinclair"
+    },
+    {
+      "aliases" : [
+        "murphy express"
+      ],
+      "category" : "gas",
+      "id" : "murphy-usa",
+      "mcc" : "5541",
+      "name" : "Murphy USA"
+    },
+    {
+      "category" : "gas",
+      "coding" : "varies",
+      "id" : "speedway",
+      "mcc" : "5541",
+      "name" : "Speedway",
+      "note" : "Fuel paid at the pump posts as a gas station; purchases inside the store may post as a convenience store.",
+      "tags" : [
+        "convenience-store"
+      ]
+    },
+    {
+      "category" : "gas",
+      "coding" : "varies",
+      "id" : "circle-k",
+      "mcc" : "5541",
+      "name" : "Circle K",
+      "note" : "Fuel paid at the pump posts as a gas station; purchases inside the store may post as a convenience store.",
+      "tags" : [
+        "convenience-store"
+      ]
+    },
+    {
+      "aliases" : [
+        "7 11",
+        "seven eleven",
+        "7eleven"
+      ],
+      "category" : "gas",
+      "coding" : "varies",
+      "id" : "7-eleven",
+      "mcc" : "5499",
+      "name" : "7-Eleven",
+      "note" : "Fuel paid at the pump posts as a gas station; purchases inside the store may post as a convenience store.",
+      "tags" : [
+        "convenience-store"
+      ]
+    },
+    {
+      "category" : "gas",
+      "coding" : "varies",
+      "id" : "wawa",
+      "mcc" : "5541",
+      "name" : "Wawa",
+      "note" : "Fuel paid at the pump posts as a gas station; purchases inside the store may post as a convenience store.",
+      "tags" : [
+        "convenience-store"
+      ]
+    },
+    {
+      "category" : "gas",
+      "coding" : "varies",
+      "id" : "sheetz",
+      "mcc" : "5541",
+      "name" : "Sheetz",
+      "note" : "Fuel paid at the pump posts as a gas station; purchases inside the store may post as a convenience store.",
+      "tags" : [
+        "convenience-store"
+      ]
+    },
+    {
+      "aliases" : [
+        "qt",
+        "quik trip"
+      ],
+      "category" : "gas",
+      "coding" : "varies",
+      "id" : "quiktrip",
+      "mcc" : "5541",
+      "name" : "QuikTrip",
+      "note" : "Fuel paid at the pump posts as a gas station; purchases inside the store may post as a convenience store.",
+      "tags" : [
+        "convenience-store"
+      ]
+    },
+    {
+      "aliases" : [
+        "caseys general store"
+      ],
+      "category" : "gas",
+      "coding" : "varies",
+      "id" : "caseys",
+      "mcc" : "5541",
+      "name" : "Casey's",
+      "note" : "Fuel paid at the pump posts as a gas station; purchases inside the store may post as a convenience store.",
+      "tags" : [
+        "convenience-store"
+      ]
+    },
+    {
+      "aliases" : [
+        "buc ees",
+        "bucees"
+      ],
+      "category" : "gas",
+      "coding" : "varies",
+      "id" : "bucees",
+      "mcc" : "5541",
+      "name" : "Buc-ee's",
+      "note" : "Fuel paid at the pump posts as a gas station; purchases inside the store may post as a convenience store.",
+      "tags" : [
+        "convenience-store"
+      ]
+    },
+    {
+      "category" : "gas",
+      "coding" : "varies",
+      "id" : "racetrac",
+      "mcc" : "5541",
+      "name" : "RaceTrac",
+      "note" : "Fuel paid at the pump posts as a gas station; purchases inside the store may post as a convenience store.",
+      "tags" : [
+        "convenience-store"
+      ]
+    },
+    {
+      "acceptedNetworks" : [
+        "visa"
+      ],
+      "aliases" : [
+        "costco gasoline",
+        "costco fuel",
+        "costco gas station"
+      ],
+      "category" : "gas",
+      "id" : "costco-gas",
+      "mcc" : "5542",
+      "name" : "Costco Gas",
+      "note" : "Costco gas stations take only Visa credit cards.",
+      "tags" : [
+        "warehouse-club-fuel"
+      ],
+      "variantOf" : "costco"
+    },
+    {
+      "aliases" : [
+        "sams club gas",
+        "sams gas",
+        "sams fuel center"
+      ],
+      "category" : "gas",
+      "id" : "sams-club-fuel",
+      "mcc" : "5542",
+      "name" : "Sam's Club Fuel",
+      "tags" : [
+        "warehouse-club-fuel"
+      ],
+      "variantOf" : "sams-club"
+    },
+    {
+      "aliases" : [
+        "bjs fuel",
+        "bjs gas station"
+      ],
+      "category" : "gas",
+      "id" : "bjs-gas",
+      "mcc" : "5542",
+      "name" : "BJ's Gas",
+      "tags" : [
+        "warehouse-club-fuel"
+      ],
+      "variantOf" : "bjs"
+    },
+    {
+      "aliases" : [
+        "kroger gas",
+        "kroger fuel"
+      ],
+      "category" : "gas",
+      "id" : "kroger-fuel",
+      "mcc" : "5542",
+      "name" : "Kroger Fuel Center",
+      "tags" : [
+        "supermarket-fuel"
+      ],
+      "variantOf" : "kroger"
+    },
+    {
+      "aliases" : [
+        "safeway gas",
+        "safeway fuel station"
+      ],
+      "category" : "gas",
+      "id" : "safeway-fuel",
+      "mcc" : "5542",
+      "name" : "Safeway Fuel",
+      "tags" : [
+        "supermarket-fuel"
+      ],
+      "variantOf" : "safeway"
+    },
+    {
+      "aliases" : [
+        "heb gas",
+        "h e b gas"
+      ],
+      "category" : "gas",
+      "id" : "heb-fuel",
+      "mcc" : "5542",
+      "name" : "H-E-B Fuel",
+      "tags" : [
+        "supermarket-fuel"
+      ],
+      "variantOf" : "heb"
+    },
+    {
+      "aliases" : [
+        "meijer fuel",
+        "meijer gas station"
+      ],
+      "category" : "gas",
+      "id" : "meijer-gas",
+      "mcc" : "5542",
+      "name" : "Meijer Gas",
+      "tags" : [
+        "superstore-fuel"
+      ],
+      "variantOf" : "meijer"
+    },
+    {
+      "aliases" : [
+        "walmart gas",
+        "walmart fuel station"
+      ],
+      "category" : "gas",
+      "id" : "walmart-fuel",
+      "mcc" : "5542",
+      "name" : "Walmart Fuel",
+      "tags" : [
+        "superstore-fuel"
+      ],
+      "variantOf" : "walmart"
+    },
+    {
+      "aliases" : [
+        "supercharger",
+        "tesla charging"
+      ],
+      "category" : "ev-charging",
+      "id" : "tesla-supercharger",
+      "mcc" : "5552",
+      "name" : "Tesla Supercharger"
+    },
+    {
+      "category" : "ev-charging",
+      "id" : "electrify-america",
+      "mcc" : "5552",
+      "name" : "Electrify America"
+    },
+    {
+      "aliases" : [
+        "charge point"
+      ],
+      "category" : "ev-charging",
+      "id" : "chargepoint",
+      "mcc" : "5552",
+      "name" : "ChargePoint"
+    },
+    {
+      "category" : "ev-charging",
+      "id" : "evgo",
+      "mcc" : "5552",
+      "name" : "EVgo"
+    },
+    {
+      "category" : "restaurants",
+      "id" : "olive-garden",
+      "mcc" : "5812",
+      "name" : "Olive Garden"
+    },
+    {
+      "aliases" : [
+        "cheesecake factory"
+      ],
+      "category" : "restaurants",
+      "id" : "cheesecake-factory",
+      "mcc" : "5812",
+      "name" : "The Cheesecake Factory"
+    },
+    {
+      "aliases" : [
+        "chilis grill and bar"
+      ],
+      "category" : "restaurants",
+      "id" : "chilis",
+      "mcc" : "5812",
+      "name" : "Chili's"
+    },
+    {
+      "category" : "restaurants",
+      "id" : "applebees",
+      "mcc" : "5812",
+      "name" : "Applebee's"
+    },
+    {
+      "category" : "restaurants",
+      "id" : "texas-roadhouse",
+      "mcc" : "5812",
+      "name" : "Texas Roadhouse"
+    },
+    {
+      "aliases" : [
+        "outback"
+      ],
+      "category" : "restaurants",
+      "id" : "outback",
+      "mcc" : "5812",
+      "name" : "Outback Steakhouse"
+    },
+    {
+      "category" : "restaurants",
+      "id" : "red-lobster",
+      "mcc" : "5812",
+      "name" : "Red Lobster"
+    },
+    {
+      "category" : "restaurants",
+      "id" : "ihop",
+      "mcc" : "5812",
+      "name" : "IHOP"
+    },
+    {
+      "category" : "restaurants",
+      "id" : "dennys",
+      "mcc" : "5812",
+      "name" : "Denny's"
+    },
+    {
+      "category" : "restaurants",
+      "id" : "cracker-barrel",
+      "mcc" : "5812",
+      "name" : "Cracker Barrel"
+    },
+    {
+      "aliases" : [
+        "bww",
+        "b dubs"
+      ],
+      "category" : "restaurants",
+      "id" : "buffalo-wild-wings",
+      "mcc" : "5812",
+      "name" : "Buffalo Wild Wings"
+    },
+    {
+      "aliases" : [
+        "panera"
+      ],
+      "category" : "fast-food",
+      "id" : "panera",
+      "mcc" : "5814",
+      "name" : "Panera Bread"
+    },
+    {
+      "aliases" : [
+        "chipotle mexican grill"
+      ],
+      "category" : "fast-food",
+      "id" : "chipotle",
+      "mcc" : "5814",
+      "name" : "Chipotle"
+    },
+    {
+      "aliases" : [
+        "mcd",
+        "mickey ds"
+      ],
+      "category" : "fast-food",
+      "id" : "mcdonalds",
+      "mcc" : "5814",
+      "name" : "McDonald's"
+    },
+    {
+      "category" : "fast-food",
+      "id" : "burger-king",
+      "mcc" : "5814",
+      "name" : "Burger King"
+    },
+    {
+      "category" : "fast-food",
+      "id" : "wendys",
+      "mcc" : "5814",
+      "name" : "Wendy's"
+    },
+    {
+      "category" : "fast-food",
+      "id" : "taco-bell",
+      "mcc" : "5814",
+      "name" : "Taco Bell"
+    },
+    {
+      "aliases" : [
+        "chickfila",
+        "chick fil a"
+      ],
+      "category" : "fast-food",
+      "id" : "chick-fil-a",
+      "mcc" : "5814",
+      "name" : "Chick-fil-A"
+    },
+    {
+      "aliases" : [
+        "subway sandwiches"
+      ],
+      "category" : "fast-food",
+      "id" : "subway",
+      "mcc" : "5814",
+      "name" : "Subway"
+    },
+    {
+      "aliases" : [
+        "kentucky fried chicken"
+      ],
+      "category" : "fast-food",
+      "id" : "kfc",
+      "mcc" : "5814",
+      "name" : "KFC"
+    },
+    {
+      "category" : "fast-food",
+      "id" : "popeyes",
+      "mcc" : "5814",
+      "name" : "Popeyes"
+    },
+    {
+      "category" : "fast-food",
+      "id" : "five-guys",
+      "mcc" : "5814",
+      "name" : "Five Guys"
+    },
+    {
+      "aliases" : [
+        "in n out",
+        "innout"
+      ],
+      "category" : "fast-food",
+      "id" : "in-n-out",
+      "mcc" : "5814",
+      "name" : "In-N-Out Burger"
+    },
+    {
+      "category" : "fast-food",
+      "id" : "shake-shack",
+      "mcc" : "5814",
+      "name" : "Shake Shack"
+    },
+    {
+      "aliases" : [
+        "dominos pizza"
+      ],
+      "category" : "fast-food",
+      "id" : "dominos",
+      "mcc" : "5814",
+      "name" : "Domino's"
+    },
+    {
+      "category" : "fast-food",
+      "id" : "pizza-hut",
+      "mcc" : "5814",
+      "name" : "Pizza Hut"
+    },
+    {
+      "aliases" : [
+        "papa john's"
+      ],
+      "category" : "fast-food",
+      "id" : "papa-johns",
+      "mcc" : "5814",
+      "name" : "Papa Johns"
+    },
+    {
+      "category" : "fast-food",
+      "id" : "panda-express",
+      "mcc" : "5814",
+      "name" : "Panda Express"
+    },
+    {
+      "aliases" : [
+        "sbux"
+      ],
+      "category" : "coffee-shops",
+      "id" : "starbucks",
+      "mcc" : "5814",
+      "name" : "Starbucks",
+      "note" : "A Starbucks inside a grocery store, hotel or airport can post under the host business instead."
+    },
+    {
+      "aliases" : [
+        "dunkin donuts"
+      ],
+      "category" : "coffee-shops",
+      "id" : "dunkin",
+      "mcc" : "5814",
+      "name" : "Dunkin'"
+    },
+    {
+      "aliases" : [
+        "peets"
+      ],
+      "category" : "coffee-shops",
+      "id" : "peets",
+      "mcc" : "5814",
+      "name" : "Peet's Coffee"
+    },
+    {
+      "aliases" : [
+        "dutch brothers"
+      ],
+      "category" : "coffee-shops",
+      "id" : "dutch-bros",
+      "mcc" : "5814",
+      "name" : "Dutch Bros"
+    },
+    {
+      "aliases" : [
+        "door dash"
+      ],
+      "category" : "food-delivery",
+      "coding" : "varies",
+      "id" : "doordash",
+      "mcc" : "5812",
+      "name" : "DoorDash",
+      "note" : "Restaurant orders usually post as dining; grocery and convenience orders may not."
+    },
+    {
+      "aliases" : [
+        "ubereats"
+      ],
+      "category" : "food-delivery",
+      "coding" : "varies",
+      "id" : "uber-eats",
+      "mcc" : "5812",
+      "name" : "Uber Eats",
+      "note" : "Restaurant orders usually post as dining; grocery and convenience orders may not."
+    },
+    {
+      "aliases" : [
+        "grub hub",
+        "seamless"
+      ],
+      "category" : "food-delivery",
+      "coding" : "varies",
+      "id" : "grubhub",
+      "mcc" : "5812",
+      "name" : "Grubhub"
+    },
+    {
+      "category" : "grocery-delivery",
+      "coding" : "varies",
+      "id" : "instacart",
+      "mcc" : "5411",
+      "name" : "Instacart",
+      "note" : "Usually posts as a grocery store, but some retailers' orders post under the retailer."
+    },
+    {
+      "category" : "groceries",
+      "id" : "kroger",
+      "mcc" : "5411",
+      "name" : "Kroger",
+      "tags" : [
+        "supermarket"
+      ]
+    },
+    {
+      "category" : "groceries",
+      "id" : "safeway",
+      "mcc" : "5411",
+      "name" : "Safeway",
+      "tags" : [
+        "supermarket"
+      ]
+    },
+    {
+      "category" : "groceries",
+      "id" : "albertsons",
+      "mcc" : "5411",
+      "name" : "Albertsons",
+      "tags" : [
+        "supermarket"
+      ]
+    },
+    {
+      "category" : "groceries",
+      "id" : "publix",
+      "mcc" : "5411",
+      "name" : "Publix",
+      "tags" : [
+        "supermarket"
+      ]
+    },
+    {
+      "aliases" : [
+        "heb",
+        "h e b"
+      ],
+      "category" : "groceries",
+      "id" : "heb",
+      "mcc" : "5411",
+      "name" : "H-E-B",
+      "tags" : [
+        "supermarket"
+      ]
+    },
+    {
+      "aliases" : [
+        "whole foods",
+        "wholefoods",
+        "wfm"
+      ],
+      "category" : "groceries",
+      "id" : "whole-foods",
+      "mcc" : "5411",
+      "name" : "Whole Foods Market",
+      "note" : "A grocery store everywhere; Chase also counts it in its Amazon quarters, Discover does not.",
+      "tags" : [
+        "supermarket"
+      ]
+    },
+    {
+      "aliases" : [
+        "trader joes",
+        "tjs"
+      ],
+      "category" : "groceries",
+      "id" : "trader-joes",
+      "mcc" : "5411",
+      "name" : "Trader Joe's",
+      "tags" : [
+        "supermarket"
+      ]
+    },
+    {
+      "category" : "groceries",
+      "id" : "aldi",
+      "mcc" : "5411",
+      "name" : "Aldi",
+      "tags" : [
+        "supermarket"
+      ]
+    },
+    {
+      "category" : "groceries",
+      "id" : "wegmans",
+      "mcc" : "5411",
+      "name" : "Wegmans",
+      "tags" : [
+        "supermarket"
+      ]
+    },
+    {
+      "aliases" : [
+        "sprouts"
+      ],
+      "category" : "groceries",
+      "id" : "sprouts",
+      "mcc" : "5411",
+      "name" : "Sprouts Farmers Market",
+      "tags" : [
+        "supermarket"
+      ]
+    },
+    {
+      "category" : "groceries",
+      "id" : "food-lion",
+      "mcc" : "5411",
+      "name" : "Food Lion",
+      "tags" : [
+        "supermarket"
+      ]
+    },
+    {
+      "aliases" : [
+        "giant food",
+        "giant eagle"
+      ],
+      "category" : "groceries",
+      "id" : "giant",
+      "mcc" : "5411",
+      "name" : "Giant",
+      "tags" : [
+        "supermarket"
+      ]
+    },
+    {
+      "aliases" : [
+        "stop and shop"
+      ],
+      "category" : "groceries",
+      "id" : "stop-and-shop",
+      "mcc" : "5411",
+      "name" : "Stop & Shop",
+      "tags" : [
+        "supermarket"
+      ]
+    },
+    {
+      "category" : "groceries",
+      "id" : "ralphs",
+      "mcc" : "5411",
+      "name" : "Ralphs",
+      "tags" : [
+        "supermarket"
+      ]
+    },
+    {
+      "category" : "groceries",
+      "id" : "vons",
+      "mcc" : "5411",
+      "name" : "Vons",
+      "tags" : [
+        "supermarket"
+      ]
+    },
+    {
+      "category" : "groceries",
+      "id" : "harris-teeter",
+      "mcc" : "5411",
+      "name" : "Harris Teeter",
+      "tags" : [
+        "supermarket"
+      ]
+    },
+    {
+      "aliases" : [
+        "hyvee"
+      ],
+      "category" : "groceries",
+      "id" : "hy-vee",
+      "mcc" : "5411",
+      "name" : "Hy-Vee",
+      "tags" : [
+        "supermarket"
+      ]
+    },
+    {
+      "aliases" : [
+        "winco"
+      ],
+      "category" : "groceries",
+      "id" : "winco",
+      "mcc" : "5411",
+      "name" : "WinCo Foods",
+      "tags" : [
+        "supermarket"
+      ]
+    },
+    {
+      "category" : "groceries",
+      "coding" : "varies",
+      "id" : "fred-meyer",
+      "mcc" : "5411",
+      "name" : "Fred Meyer",
+      "note" : "A grocery-led superstore; how it posts can vary by location.",
+      "tags" : [
+        "supermarket"
+      ]
+    },
+    {
+      "category" : "groceries",
+      "coding" : "varies",
+      "id" : "meijer",
+      "mcc" : "5411",
+      "name" : "Meijer",
+      "note" : "A grocery-led supercenter; how it posts can vary by location.",
+      "tags" : [
+        "supermarket"
+      ]
+    },
+    {
+      "acceptedNetworks" : [
+        "visa"
+      ],
+      "acceptedNetworksOnline" : [
+        "visa",
+        "mastercard"
+      ],
+      "aliases" : [
+        "costco wholesale",
+        "costco com",
+        "costco warehouse"
+      ],
+      "category" : "wholesale-clubs",
+      "id" : "costco",
+      "mcc" : "5300",
+      "name" : "Costco",
+      "note" : "Posts as a wholesale club, not a grocery store. Warehouses take only Visa credit cards; Costco.com also takes Mastercard.",
+      "tags" : [
+        "warehouse-club"
+      ]
+    },
+    {
+      "category" : "travel-agencies",
+      "id" : "costco-travel",
+      "mcc" : "4722",
+      "name" : "Costco Travel",
+      "variantOf" : "costco"
+    },
+    {
+      "aliases" : [
+        "sams club",
+        "sams"
+      ],
+      "category" : "wholesale-clubs",
+      "id" : "sams-club",
+      "mcc" : "5300",
+      "name" : "Sam's Club",
+      "note" : "Posts as a wholesale club, not a grocery store.",
+      "tags" : [
+        "warehouse-club"
+      ]
+    },
+    {
+      "aliases" : [
+        "bjs",
+        "bjs wholesale"
+      ],
+      "category" : "wholesale-clubs",
+      "id" : "bjs",
+      "mcc" : "5300",
+      "name" : "BJ's Wholesale Club",
+      "note" : "Posts as a wholesale club, not a grocery store.",
+      "tags" : [
+        "warehouse-club"
+      ]
+    },
+    {
+      "aliases" : [
+        "wal mart",
+        "walmart supercenter",
+        "walmart com",
+        "walmart neighborhood market"
+      ],
+      "category" : "superstores",
+      "id" : "walmart",
+      "mcc" : "5411",
+      "name" : "Walmart",
+      "note" : "Issuers name Walmart as excluded from grocery categories, even for groceries.",
+      "onlineCategory" : "superstores",
+      "tags" : [
+        "superstore"
+      ]
+    },
+    {
+      "aliases" : [
+        "target com",
+        "super target"
+      ],
+      "category" : "superstores",
+      "id" : "target",
+      "mcc" : "5310",
+      "name" : "Target",
+      "note" : "Issuers name Target as excluded from grocery categories, even for groceries.",
+      "onlineCategory" : "superstores",
+      "tags" : [
+        "superstore"
+      ]
+    },
+    {
+      "aliases" : [
+        "cvs"
+      ],
+      "category" : "drugstores",
+      "id" : "cvs",
+      "mcc" : "5912",
+      "name" : "CVS Pharmacy"
+    },
+    {
+      "category" : "drugstores",
+      "id" : "walgreens",
+      "mcc" : "5912",
+      "name" : "Walgreens"
+    },
+    {
+      "category" : "drugstores",
+      "id" : "rite-aid",
+      "mcc" : "5912",
+      "name" : "Rite Aid"
+    },
+    {
+      "category" : "drugstores",
+      "id" : "duane-reade",
+      "mcc" : "5912",
+      "name" : "Duane Reade"
+    },
+    {
+      "aliases" : [
+        "amazon com",
+        "amzn",
+        "amazon prime",
+        "amazon marketplace"
+      ],
+      "category" : "online-shopping",
+      "id" : "amazon",
+      "mcc" : "5942",
+      "name" : "Amazon",
+      "note" : "Named directly in Amazon bonus quarters. Merchants that only use Amazon Pay are not included."
+    },
+    {
+      "category" : "online-shopping",
+      "coding" : "varies",
+      "id" : "ebay",
+      "mcc" : "5999",
+      "name" : "eBay",
+      "tags" : [
+        "third-party-marketplace"
+      ]
+    },
+    {
+      "category" : "online-shopping",
+      "coding" : "varies",
+      "id" : "etsy",
+      "mcc" : "5999",
+      "name" : "Etsy",
+      "tags" : [
+        "third-party-marketplace"
+      ]
+    },
+    {
+      "category" : "online-shopping",
+      "id" : "temu",
+      "mcc" : "5999",
+      "name" : "Temu"
+    },
+    {
+      "aliases" : [
+        "bestbuy"
+      ],
+      "category" : "electronics",
+      "id" : "best-buy",
+      "mcc" : "5732",
+      "name" : "Best Buy"
+    },
+    {
+      "aliases" : [
+        "apple com",
+        "apple"
+      ],
+      "category" : "electronics",
+      "id" : "apple-store",
+      "mcc" : "5732",
+      "name" : "Apple Store"
+    },
+    {
+      "category" : "department-stores",
+      "id" : "macys",
+      "mcc" : "5311",
+      "name" : "Macy's"
+    },
+    {
+      "category" : "department-stores",
+      "id" : "kohls",
+      "mcc" : "5311",
+      "name" : "Kohl's"
+    },
+    {
+      "category" : "department-stores",
+      "id" : "nordstrom",
+      "mcc" : "5311",
+      "name" : "Nordstrom"
+    },
+    {
+      "aliases" : [
+        "jc penney",
+        "penneys"
+      ],
+      "category" : "department-stores",
+      "id" : "jcpenney",
+      "mcc" : "5311",
+      "name" : "JCPenney"
+    },
+    {
+      "category" : "department-stores",
+      "id" : "dillards",
+      "mcc" : "5311",
+      "name" : "Dillard's"
+    },
+    {
+      "category" : "department-stores",
+      "id" : "bloomingdales",
+      "mcc" : "5311",
+      "name" : "Bloomingdale's"
+    },
+    {
+      "category" : "apparel",
+      "id" : "old-navy",
+      "mcc" : "5651",
+      "name" : "Old Navy"
+    },
+    {
+      "category" : "apparel",
+      "id" : "gap",
+      "mcc" : "5651",
+      "name" : "Gap"
+    },
+    {
+      "category" : "apparel",
+      "id" : "nike",
+      "mcc" : "5661",
+      "name" : "Nike"
+    },
+    {
+      "aliases" : [
+        "tj maxx",
+        "tjmaxx"
+      ],
+      "category" : "apparel",
+      "id" : "tj-maxx",
+      "mcc" : "5651",
+      "name" : "T.J. Maxx"
+    },
+    {
+      "category" : "apparel",
+      "id" : "marshalls",
+      "mcc" : "5651",
+      "name" : "Marshalls"
+    },
+    {
+      "aliases" : [
+        "ross"
+      ],
+      "category" : "apparel",
+      "id" : "ross",
+      "mcc" : "5651",
+      "name" : "Ross Dress for Less"
+    },
+    {
+      "aliases" : [
+        "home depot",
+        "homedepot"
+      ],
+      "category" : "home-improvement",
+      "id" : "home-depot",
+      "mcc" : "5200",
+      "name" : "The Home Depot"
+    },
+    {
+      "category" : "home-improvement",
+      "id" : "lowes",
+      "mcc" : "5200",
+      "name" : "Lowe's"
+    },
+    {
+      "category" : "home-improvement",
+      "id" : "ace-hardware",
+      "mcc" : "5251",
+      "name" : "Ace Hardware"
+    },
+    {
+      "category" : "home-improvement",
+      "id" : "menards",
+      "mcc" : "5200",
+      "name" : "Menards"
+    },
+    {
+      "category" : "furniture",
+      "id" : "ikea",
+      "mcc" : "5712",
+      "name" : "IKEA"
+    },
+    {
+      "category" : "furniture",
+      "id" : "wayfair",
+      "mcc" : "5712",
+      "name" : "Wayfair"
+    },
+    {
+      "category" : "pet-stores",
+      "id" : "petco",
+      "mcc" : "5995",
+      "name" : "Petco"
+    },
+    {
+      "category" : "pet-stores",
+      "id" : "petsmart",
+      "mcc" : "5995",
+      "name" : "PetSmart"
+    },
+    {
+      "category" : "pet-stores",
+      "id" : "chewy",
+      "mcc" : "5995",
+      "name" : "Chewy"
+    },
+    {
+      "category" : "streaming",
+      "id" : "netflix",
+      "mcc" : "4899",
+      "name" : "Netflix"
+    },
+    {
+      "category" : "streaming",
+      "id" : "hulu",
+      "mcc" : "4899",
+      "name" : "Hulu"
+    },
+    {
+      "aliases" : [
+        "disney plus",
+        "disneyplus"
+      ],
+      "category" : "streaming",
+      "id" : "disney-plus",
+      "mcc" : "4899",
+      "name" : "Disney+"
+    },
+    {
+      "aliases" : [
+        "espn plus"
+      ],
+      "category" : "streaming",
+      "id" : "espn-plus",
+      "mcc" : "4899",
+      "name" : "ESPN+"
+    },
+    {
+      "category" : "streaming",
+      "id" : "spotify",
+      "mcc" : "5815",
+      "name" : "Spotify"
+    },
+    {
+      "category" : "streaming",
+      "id" : "apple-music",
+      "mcc" : "5815",
+      "name" : "Apple Music"
+    },
+    {
+      "aliases" : [
+        "apple tv plus",
+        "appletv"
+      ],
+      "category" : "streaming",
+      "id" : "apple-tv",
+      "mcc" : "4899",
+      "name" : "Apple TV"
+    },
+    {
+      "aliases" : [
+        "app store",
+        "apple com bill",
+        "itunes",
+        "icloud",
+        "apple services",
+        "apple one",
+        "apple arcade"
+      ],
+      "category" : "other",
+      "id" : "apple-services",
+      "mcc" : "5818",
+      "name" : "App Store and Apple services",
+      "note" : "Digital purchases and subscriptions billed by Apple; statements show APPLE.COM/BILL."
+    },
+    {
+      "category" : "streaming",
+      "id" : "youtube-tv",
+      "mcc" : "4899",
+      "name" : "YouTube TV"
+    },
+    {
+      "aliases" : [
+        "youtube music"
+      ],
+      "category" : "streaming",
+      "id" : "youtube-premium",
+      "mcc" : "4899",
+      "name" : "YouTube Premium"
+    },
+    {
+      "aliases" : [
+        "hbo max",
+        "hbo"
+      ],
+      "category" : "streaming",
+      "id" : "max",
+      "mcc" : "4899",
+      "name" : "Max"
+    },
+    {
+      "category" : "streaming",
+      "id" : "peacock",
+      "mcc" : "4899",
+      "name" : "Peacock"
+    },
+    {
+      "aliases" : [
+        "paramount plus",
+        "showtime"
+      ],
+      "category" : "streaming",
+      "id" : "paramount-plus",
+      "mcc" : "4899",
+      "name" : "Paramount+"
+    },
+    {
+      "aliases" : [
+        "sirius xm",
+        "sirius"
+      ],
+      "category" : "streaming",
+      "id" : "siriusxm",
+      "mcc" : "4899",
+      "name" : "SiriusXM"
+    },
+    {
+      "category" : "streaming",
+      "id" : "pandora",
+      "mcc" : "5815",
+      "name" : "Pandora"
+    },
+    {
+      "aliases" : [
+        "sling"
+      ],
+      "category" : "streaming",
+      "id" : "sling-tv",
+      "mcc" : "4899",
+      "name" : "Sling TV"
+    },
+    {
+      "aliases" : [
+        "fubo tv",
+        "fubotv"
+      ],
+      "category" : "streaming",
+      "id" : "fubo",
+      "mcc" : "4899",
+      "name" : "Fubo"
+    },
+    {
+      "aliases" : [
+        "vudu"
+      ],
+      "category" : "streaming",
+      "id" : "fandango-at-home",
+      "mcc" : "4899",
+      "name" : "Fandango at Home"
+    },
+    {
+      "aliases" : [
+        "prime video"
+      ],
+      "category" : "streaming",
+      "id" : "amazon-prime-video",
+      "mcc" : "4899",
+      "name" : "Amazon Prime Video"
+    },
+    {
+      "category" : "streaming",
+      "id" : "audible",
+      "mcc" : "5815",
+      "name" : "Audible"
+    },
+    {
+      "category" : "streaming",
+      "id" : "starz",
+      "mcc" : "4899",
+      "name" : "Starz"
+    },
+    {
+      "aliases" : [
+        "uber ride",
+        "uber trip"
+      ],
+      "category" : "rideshare",
+      "id" : "uber",
+      "mcc" : "4121",
+      "name" : "Uber"
+    },
+    {
+      "category" : "rideshare",
+      "id" : "lyft",
+      "mcc" : "4121",
+      "name" : "Lyft"
+    },
+    {
+      "aliases" : [
+        "omny",
+        "metrocard",
+        "nyc subway"
+      ],
+      "category" : "transit",
+      "id" : "mta",
+      "mcc" : "4111",
+      "name" : "MTA"
+    },
+    {
+      "aliases" : [
+        "clipper",
+        "clipper card"
+      ],
+      "category" : "transit",
+      "id" : "bart",
+      "mcc" : "4111",
+      "name" : "BART"
+    },
+    {
+      "aliases" : [
+        "cta"
+      ],
+      "category" : "transit",
+      "id" : "ventra",
+      "mcc" : "4111",
+      "name" : "Ventra"
+    },
+    {
+      "category" : "transit",
+      "id" : "septa",
+      "mcc" : "4111",
+      "name" : "SEPTA"
+    },
+    {
+      "aliases" : [
+        "smartrip",
+        "dc metro"
+      ],
+      "category" : "transit",
+      "id" : "wmata",
+      "mcc" : "4111",
+      "name" : "WMATA"
+    },
+    {
+      "category" : "transit",
+      "coding" : "varies",
+      "id" : "amtrak",
+      "mcc" : "4112",
+      "name" : "Amtrak",
+      "note" : "Long-distance rail: some cards treat it as transit, some as travel and some as neither."
+    },
+    {
+      "aliases" : [
+        "chasetravel",
+        "chase travel portal",
+        "chase ultimate rewards travel"
+      ],
+      "category" : "travel-agencies",
+      "id" : "chase-travel",
+      "mcc" : "4722",
+      "name" : "Chase Travel",
+      "note" : "Chase's own travel portal. Only Chase cards earn a portal rate here.",
+      "tags" : [
+        "issuer-travel-portal"
+      ]
+    },
+    {
+      "category" : "travel-agencies",
+      "id" : "capital-one-travel",
+      "mcc" : "4722",
+      "name" : "Capital One Travel",
+      "tags" : [
+        "issuer-travel-portal"
+      ]
+    },
+    {
+      "category" : "travel-agencies",
+      "coding" : "varies",
+      "id" : "expedia",
+      "mcc" : "4722",
+      "name" : "Expedia"
+    },
+    {
+      "aliases" : [
+        "booking com",
+        "booking"
+      ],
+      "category" : "travel-agencies",
+      "coding" : "varies",
+      "id" : "booking-com",
+      "mcc" : "4722",
+      "name" : "Booking.com"
+    },
+    {
+      "category" : "travel-agencies",
+      "coding" : "varies",
+      "id" : "priceline",
+      "mcc" : "4722",
+      "name" : "Priceline"
+    },
+    {
+      "aliases" : [
+        "delta",
+        "delta airlines"
+      ],
+      "category" : "airfare",
+      "id" : "delta",
+      "mcc" : "3058",
+      "name" : "Delta Air Lines"
+    },
+    {
+      "aliases" : [
+        "united air"
+      ],
+      "category" : "airfare",
+      "id" : "united",
+      "mcc" : "3000",
+      "name" : "United Airlines"
+    },
+    {
+      "aliases" : [
+        "aa com"
+      ],
+      "category" : "airfare",
+      "id" : "american-airlines",
+      "mcc" : "3001",
+      "name" : "American Airlines"
+    },
+    {
+      "aliases" : [
+        "southwest",
+        "swa"
+      ],
+      "category" : "airfare",
+      "id" : "southwest",
+      "mcc" : "3066",
+      "name" : "Southwest Airlines"
+    },
+    {
+      "aliases" : [
+        "alaska air"
+      ],
+      "category" : "airfare",
+      "id" : "alaska-airlines",
+      "mcc" : "3256",
+      "name" : "Alaska Airlines"
+    },
+    {
+      "aliases" : [
+        "jet blue"
+      ],
+      "category" : "airfare",
+      "id" : "jetblue",
+      "mcc" : "3174",
+      "name" : "JetBlue"
+    },
+    {
+      "aliases" : [
+        "marriott bonvoy",
+        "courtyard",
+        "residence inn",
+        "sheraton",
+        "westin"
+      ],
+      "category" : "hotels",
+      "id" : "marriott",
+      "mcc" : "3509",
+      "name" : "Marriott"
+    },
+    {
+      "aliases" : [
+        "hampton inn",
+        "doubletree",
+        "embassy suites"
+      ],
+      "category" : "hotels",
+      "id" : "hilton",
+      "mcc" : "3504",
+      "name" : "Hilton"
+    },
+    {
+      "aliases" : [
+        "hyatt place",
+        "hyatt regency"
+      ],
+      "category" : "hotels",
+      "id" : "hyatt",
+      "mcc" : "3640",
+      "name" : "Hyatt"
+    },
+    {
+      "aliases" : [
+        "ihg",
+        "holiday inn",
+        "intercontinental"
+      ],
+      "category" : "hotels",
+      "id" : "ihg",
+      "mcc" : "3501",
+      "name" : "IHG Hotels"
+    },
+    {
+      "category" : "hotels",
+      "coding" : "varies",
+      "id" : "airbnb",
+      "mcc" : "4722",
+      "name" : "Airbnb",
+      "note" : "Can post as lodging or as a travel agency."
+    },
+    {
+      "category" : "hotels",
+      "coding" : "varies",
+      "id" : "vrbo",
+      "mcc" : "4722",
+      "name" : "Vrbo",
+      "note" : "Can post as lodging or as a travel agency."
+    },
+    {
+      "category" : "car-rental",
+      "id" : "hertz",
+      "mcc" : "3357",
+      "name" : "Hertz"
+    },
+    {
+      "aliases" : [
+        "enterprise"
+      ],
+      "category" : "car-rental",
+      "id" : "enterprise",
+      "mcc" : "3405",
+      "name" : "Enterprise Rent-A-Car"
+    },
+    {
+      "category" : "car-rental",
+      "id" : "avis",
+      "mcc" : "3389",
+      "name" : "Avis"
+    },
+    {
+      "aliases" : [
+        "budget car rental"
+      ],
+      "category" : "car-rental",
+      "id" : "budget",
+      "mcc" : "3366",
+      "name" : "Budget Rent a Car"
+    },
+    {
+      "aliases" : [
+        "ncl",
+        "norwegian cruise"
+      ],
+      "category" : "cruises",
+      "id" : "norwegian-cruise-line",
+      "mcc" : "4411",
+      "name" : "Norwegian Cruise Line"
+    },
+    {
+      "aliases" : [
+        "carnival"
+      ],
+      "category" : "cruises",
+      "id" : "carnival",
+      "mcc" : "4411",
+      "name" : "Carnival Cruise Line"
+    },
+    {
+      "category" : "cruises",
+      "id" : "royal-caribbean",
+      "mcc" : "4411",
+      "name" : "Royal Caribbean"
+    },
+    {
+      "aliases" : [
+        "verizon wireless",
+        "verizon fios"
+      ],
+      "category" : "phone-internet-cable",
+      "id" : "verizon",
+      "mcc" : "4814",
+      "name" : "Verizon"
+    },
+    {
+      "aliases" : [
+        "at and t",
+        "att"
+      ],
+      "category" : "phone-internet-cable",
+      "id" : "att",
+      "mcc" : "4814",
+      "name" : "AT&T"
+    },
+    {
+      "aliases" : [
+        "tmobile"
+      ],
+      "category" : "phone-internet-cable",
+      "id" : "t-mobile",
+      "mcc" : "4814",
+      "name" : "T-Mobile"
+    },
+    {
+      "aliases" : [
+        "comcast"
+      ],
+      "category" : "phone-internet-cable",
+      "id" : "xfinity",
+      "mcc" : "4899",
+      "name" : "Xfinity"
+    },
+    {
+      "aliases" : [
+        "charter spectrum"
+      ],
+      "category" : "phone-internet-cable",
+      "id" : "spectrum",
+      "mcc" : "4899",
+      "name" : "Spectrum"
+    },
+    {
+      "category" : "fitness",
+      "id" : "planet-fitness",
+      "mcc" : "7997",
+      "name" : "Planet Fitness"
+    },
+    {
+      "category" : "fitness",
+      "id" : "la-fitness",
+      "mcc" : "7997",
+      "name" : "LA Fitness"
+    },
+    {
+      "category" : "fitness",
+      "id" : "equinox",
+      "mcc" : "7997",
+      "name" : "Equinox"
+    },
+    {
+      "aliases" : [
+        "orangetheory",
+        "otf"
+      ],
+      "category" : "fitness",
+      "id" : "orangetheory",
+      "mcc" : "7997",
+      "name" : "Orangetheory Fitness"
+    },
+    {
+      "aliases" : [
+        "amc",
+        "amc theaters"
+      ],
+      "category" : "movie-theaters",
+      "id" : "amc",
+      "mcc" : "7832",
+      "name" : "AMC Theatres",
+      "note" : "A movie theater: Discover's entertainment category includes these, Chase's live entertainment category does not."
+    },
+    {
+      "aliases" : [
+        "regal"
+      ],
+      "category" : "movie-theaters",
+      "id" : "regal",
+      "mcc" : "7832",
+      "name" : "Regal Cinemas",
+      "note" : "A movie theater: Discover's entertainment category includes these, Chase's live entertainment category does not."
+    },
+    {
+      "category" : "movie-theaters",
+      "id" : "cinemark",
+      "mcc" : "7832",
+      "name" : "Cinemark",
+      "note" : "A movie theater: Discover's entertainment category includes these, Chase's live entertainment category does not."
+    },
+    {
+      "aliases" : [
+        "live nation"
+      ],
+      "category" : "entertainment",
+      "id" : "ticketmaster",
+      "mcc" : "7922",
+      "name" : "Ticketmaster"
+    },
+    {
+      "category" : "entertainment",
+      "coding" : "varies",
+      "id" : "stubhub",
+      "mcc" : "7922",
+      "name" : "StubHub",
+      "tags" : [
+        "third-party-marketplace"
+      ]
+    },
+    {
+      "aliases" : [
+        "red cross"
+      ],
+      "category" : "charity",
+      "id" : "american-red-cross",
+      "mcc" : "8398",
+      "name" : "American Red Cross"
+    },
+    {
+      "aliases" : [
+        "aha"
+      ],
+      "category" : "charity",
+      "id" : "american-heart-association",
+      "mcc" : "8398",
+      "name" : "American Heart Association"
+    },
+    {
+      "category" : "charity",
+      "id" : "feeding-america",
+      "mcc" : "8398",
+      "name" : "Feeding America"
+    },
+    {
+      "category" : "charity",
+      "id" : "united-way",
+      "mcc" : "8398",
+      "name" : "United Way"
+    }
+  ],
+  "notes" : "Chase Freedom (legacy), Chase Freedom Flex, Chase Freedom Unlimited, Discover it Cash Back, Costco Anywhere Visa by Citi, Wells Fargo Cash Wise Visa (legacy), Apple Card.",
+  "publishedOn" : "2026-12-14",
+  "revision" : 20261214,
+  "schemaVersion" : 1
+}
